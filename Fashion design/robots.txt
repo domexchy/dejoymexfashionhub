@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Allow: /assets/css/app.css
+Allow: /assets/js/app.js
+Allow: /assets/images/
+
+# Host and Sitemap
+Host: https://dejoymexfashionhub.com
+Sitemap: https://dejoymexfashionhub.com/sitemap.xml

@@ -1,0 +1,2243 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <!-- ============================================================
+       DEJOYMEX FASHION HUB — Official Website
+       ============================================================
+       Luxury fashion brand website. This is the production
+       homepage featuring the navigation system.
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEJOYMEX FASHION HUB — Crafting Elegance, Defining Style. Premium luxury fashion brand specializing in bespoke women's wear, bridal collections, and fashion consultation. Experience couture in Bariga, Lagos.">
+  <meta name="keywords" content="Bespoke Tailoring, Luxury Fashion, Bridal Wear, Women's Wear, Ready-to-Wear, Bariga Fashion Hub, Nigeria Fashion Designer, Custom Clothing, Haute Couture">
+  <meta name="theme-color" content="#D4AF37">
+
+  <title>DEJOYMEX FASHION HUB — Crafting Elegance, Defining Style</title>
+
+  <!-- Canonical URL for SEO -->
+  <link rel="canonical" href="https://dejoymexfashionhub.com/">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="DEJOYMEX FASHION HUB — Crafting Elegance, Defining Style">
+  <meta property="og:description" content="Premium luxury fashion brand specializing in bespoke women's wear, exquisite bridal collections, and personalized fashion consultation. Experience couture in Bariga, Lagos.">
+  <meta property="og:url" content="https://dejoymexfashionhub.com/">
+  <meta property="og:image" content="https://dejoymexfashionhub.com/assets/images/about-hero.png">
+  <meta property="og:site_name" content="DEJOYMEX FASHION HUB">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="DEJOYMEX FASHION HUB — Crafting Elegance, Defining Style">
+  <meta name="twitter:description" content="Premium luxury fashion brand specializing in bespoke women's wear, exquisite bridal collections, and personalized fashion consultation. Experience couture in Bariga, Lagos.">
+  <meta name="twitter:image" content="https://dejoymexfashionhub.com/assets/images/about-hero.png">
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts — Playfair Display + Lora -->
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Master Consolidated Stylesheet -->
+  <link rel="stylesheet" href="assets/css/app.css">
+
+  <!-- Sync Theme Switcher to Prevent Visual Flash of Theme (FOUC) -->
+  <script>
+    (function () {
+      'use strict';
+      var STORAGE_KEY = 'dejoymex-theme';
+      var THEME_LIGHT = 'light';
+      var THEME_DARK = 'dark';
+      function getPreferredTheme() {
+        var stored = localStorage.getItem(STORAGE_KEY);
+        if (stored === THEME_LIGHT || stored === THEME_DARK) return stored;
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches) return THEME_LIGHT;
+        return THEME_DARK;
+      }
+      function applyTheme(theme) {
+        document.documentElement.setAttribute('data-theme', theme);
+        localStorage.setItem(STORAGE_KEY, theme);
+      }
+      var theme = getPreferredTheme();
+      applyTheme(theme);
+
+      // Expose globally for interactive switches
+      window.toggleTheme = function () {
+        var current = document.documentElement.getAttribute('data-theme') || THEME_DARK;
+        var next = current === THEME_DARK ? THEME_LIGHT : THEME_DARK;
+        applyTheme(next);
+        var toggleButtons = document.querySelectorAll('[data-theme-toggle]');
+        toggleButtons.forEach(function (btn) {
+          var iconEl = btn.querySelector('[data-theme-icon]');
+          var labelEl = btn.querySelector('[data-theme-label]');
+          if (iconEl) iconEl.textContent = next === THEME_DARK ? '☀️' : '🌙';
+          if (labelEl) labelEl.textContent = next === THEME_DARK ? 'Light Mode' : 'Dark Mode';
+          btn.setAttribute('aria-label', next === THEME_DARK ? 'Switch to light mode' : 'Switch to dark mode');
+        });
+      };
+      
+      // Update UI state when DOM content is loaded
+      document.addEventListener('DOMContentLoaded', function() {
+        var currentTheme = document.documentElement.getAttribute('data-theme') || THEME_DARK;
+        var toggleButtons = document.querySelectorAll('[data-theme-toggle]');
+        toggleButtons.forEach(function (btn) {
+          var iconEl = btn.querySelector('[data-theme-icon]');
+          var labelEl = btn.querySelector('[data-theme-label]');
+          if (iconEl) iconEl.textContent = currentTheme === THEME_DARK ? '☀️' : '🌙';
+          if (labelEl) labelEl.textContent = currentTheme === THEME_DARK ? 'Light Mode' : 'Dark Mode';
+          btn.setAttribute('aria-label', currentTheme === THEME_DARK ? 'Switch to light mode' : 'Switch to dark mode');
+        });
+      });
+    })();
+  </script>
+
+  <!-- Local Business Structured Data JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "DEJOYMEX Fashion Hub",
+    "image": "https://dejoymexfashionhub.com/assets/images/about-hero.png",
+    "@id": "https://dejoymexfashionhub.com/#localbusiness",
+    "url": "https://dejoymexfashionhub.com/",
+    "telephone": "+2348161224365",
+    "priceRange": "$$$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "14, Oresegun Crescent",
+      "addressLocality": "Bariga",
+      "addressRegion": "Lagos",
+      "postalCode": "100244",
+      "addressCountry": "NG"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 6.5463,
+      "longitude": 3.3968
+    },
+    "openingHoursSpecification": {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "18:00"
+    },
+    "sameAs": [
+      "https://www.instagram.com/dejoymex/",
+      "https://www.facebook.com/dejoymex/",
+      "https://www.pinterest.com/dejoymex/",
+      "https://www.tiktok.com/@dejoymex"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <!-- Skip to Content — Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+
+  <!-- ============================================================
+       NAVIGATION — Desktop Navbar + Mobile Sidebar
+       ============================================================ -->
+  <header
+    id="main-navbar"
+    class="navbar navbar--transparent"
+    role="banner"
+  >
+    <div class="container navbar__inner">
+
+      <!-- LOGO / BRAND (Left) -->
+      <a href="#home" class="navbar__brand" aria-label="DEJOYMEX FASHION HUB — Home">
+        <div class="navbar__logo-text">
+          DEJOYMEX
+          <span>Fashion Hub</span>
+        </div>
+      </a>
+
+      <!-- DESKTOP NAV LINKS (Center) -->
+      <nav class="navbar__nav" aria-label="Main navigation">
+        <ul class="navbar__links" role="menubar">
+          <li role="none">
+            <a href="#home" class="navbar__link navbar__link--active" role="menuitem" id="nav-home">Home</a>
+          </li>
+          <li role="none">
+            <a href="#about" class="navbar__link" role="menuitem" id="nav-about">About Us</a>
+          </li>
+          <li role="none">
+            <a href="#gallery" class="navbar__link" role="menuitem" id="nav-gallery">Gallery</a>
+          </li>
+          <li role="none">
+            <a href="#shop" class="navbar__link" role="menuitem" id="nav-shop">
+              Shop
+              <span class="navbar__badge" aria-label="Coming soon">Soon</span>
+            </a>
+          </li>
+          <li role="none">
+            <a href="#testimonials" class="navbar__link" role="menuitem" id="nav-testimonials">Testimonials</a>
+          </li>
+          <li role="none">
+            <a href="#contact" class="navbar__link" role="menuitem" id="nav-contact">Contact</a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- CTA BUTTON (Right — Desktop) -->
+      <a
+        href="#booking"
+        class="btn btn--primary btn--sm navbar__cta"
+        id="nav-cta-desktop"
+        aria-label="Book an appointment"
+      >
+        Book Appointment
+      </a>
+
+      <!-- HAMBURGER TOGGLE (Mobile) -->
+      <button
+        type="button"
+        id="navbar-toggle"
+        class="navbar__toggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-sidebar"
+      >
+        <div class="navbar__hamburger" aria-hidden="true">
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+          <span class="navbar__hamburger-line"></span>
+        </div>
+      </button>
+
+    </div>
+  </header>
+
+
+  <!-- ============================================================
+       MOBILE SIDEBAR OVERLAY
+       ============================================================ -->
+  <div
+    id="sidebar-overlay"
+    class="sidebar-overlay"
+    aria-hidden="true"
+  ></div>
+
+
+  <!-- ============================================================
+       MOBILE SIDEBAR
+       ============================================================ -->
+  <aside
+    id="mobile-sidebar"
+    class="sidebar"
+    role="dialog"
+    aria-label="Mobile navigation menu"
+    aria-hidden="true"
+    aria-modal="true"
+  >
+    <!-- Sidebar Header -->
+    <div class="sidebar__header">
+      <span class="sidebar__brand">DEJOYMEX</span>
+      <button
+        type="button"
+        id="sidebar-close"
+        class="sidebar__close"
+        aria-label="Close navigation menu"
+      >
+        ✕
+      </button>
+    </div>
+
+    <!-- Sidebar Navigation Links -->
+    <nav class="sidebar__nav" aria-label="Mobile navigation">
+      <ul class="sidebar__links" role="menu">
+        <li role="none">
+          <a href="#home" class="sidebar__link sidebar__link--active" role="menuitem" id="sidebar-home">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            Home
+          </a>
+        </li>
+        <li role="none">
+          <a href="#about" class="sidebar__link" role="menuitem" id="sidebar-about">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            About Us
+          </a>
+        </li>
+        <li role="none">
+          <a href="#gallery" class="sidebar__link" role="menuitem" id="sidebar-gallery">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            Gallery
+          </a>
+        </li>
+        <li role="none">
+          <a href="#shop" class="sidebar__link" role="menuitem" id="sidebar-shop">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            Shop
+            <span class="sidebar__badge">Coming Soon</span>
+          </a>
+        </li>
+        <li role="none">
+          <a href="#testimonials" class="sidebar__link" role="menuitem" id="sidebar-testimonials">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            Testimonials
+          </a>
+        </li>
+        <li role="none">
+          <a href="#contact" class="sidebar__link" role="menuitem" id="sidebar-contact">
+            <span class="sidebar__link-icon" aria-hidden="true"></span>
+            Contact
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- Sidebar Divider -->
+    <div class="sidebar__divider" aria-hidden="true">
+      <span class="sidebar__divider-diamond"></span>
+    </div>
+
+    <!-- Sidebar Footer — CTA Buttons -->
+    <div class="sidebar__footer">
+      <a
+        href="#booking"
+        class="btn btn--primary btn--full"
+        id="sidebar-cta"
+        aria-label="Book an appointment"
+      >
+        Book Appointment
+      </a>
+      <a
+        href="https://wa.me/2348161224365"
+        class="sidebar__whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        id="sidebar-whatsapp"
+        aria-label="Chat with us on WhatsApp"
+      >
+        <!-- WhatsApp SVG Icon -->
+        <svg class="sidebar__whatsapp-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+        Chat on WhatsApp
+      </a>
+    </div>
+  </aside>
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================
+       Placeholder sections for scroll testing and active link
+       behavior. Only the navbar/sidebar are implemented — all
+       content sections below are stubs.
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- HOME — Hero Section Placeholder -->
+    <section id="home" class="section section--full" aria-labelledby="home-heading" style="background: linear-gradient(180deg, rgba(17,17,17,0.9) 0%, var(--bg-primary) 100%);">
+      <div class="container text-center">
+        <p class="text-xs text-gold tracking-widest text-uppercase font-semibold mb-3">Crafting Elegance, Defining Style</p>
+        <h1 id="home-heading" style="margin-bottom: var(--space-4);">
+          DEJOYMEX <span class="text-gold">FASHION HUB</span>
+        </h1>
+        <p class="text-md text-secondary mx-auto" style="max-width: 560px;">
+          Premium luxury fashion brand specializing in bespoke women's wear, exquisite bridal collections, and personalized fashion consultation.
+        </p>
+        <div class="ornament mt-6 mb-8">
+          <span class="ornament__diamond"></span>
+        </div>
+        <div class="btn-group justify-center">
+          <a href="#what-we-do" class="btn btn--primary" id="hero-cta-primary">Explore Services</a>
+          <a href="#booking" class="btn btn--outline" id="hero-cta-secondary">Book Consultation</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT US — Brand Story, Features, Stats & CTA
+         ============================================================ -->
+    <section id="about" class="section section--lg about" aria-labelledby="about-heading">
+      <div class="container">
+
+        <!-- About Grid: Image (Left) + Content (Right) -->
+        <div class="about__grid">
+
+          <!-- LEFT COLUMN — Image with Frame -->
+          <div class="about__image-col about__reveal about__reveal--left">
+            <div class="about__image-frame">
+              <div class="about__image-wrapper">
+                <img
+                  src="assets/images/about-hero.png"
+                  alt="DEJOYMEX Fashion Hub designer crafting an elegant bridal gown in a luxury atelier"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+              </div>
+
+              <!-- Floating Experience Badge -->
+              <div class="about__experience-badge" aria-label="Years of experience">
+                <span class="about__experience-badge-number">10+</span>
+                <span class="about__experience-badge-text">Years of<br>Excellence</span>
+              </div>
+
+              <!-- Decorative Dots -->
+              <div class="about__decor-dots" aria-hidden="true"></div>
+            </div>
+          </div>
+
+
+          <!-- RIGHT COLUMN — Content -->
+          <div class="about__content">
+
+            <!-- Section Label -->
+            <span class="about__label about__reveal about__reveal--fade" id="about-label">About Us</span>
+
+            <!-- Main Heading -->
+            <h2 class="about__heading about__reveal about__reveal--up" id="about-heading">
+              Creating Timeless Fashion <span class="about__heading-accent">With Excellence</span>
+            </h2>
+
+            <!-- Brand Description -->
+            <p class="about__description about__reveal about__reveal--up about__reveal--delay-1">
+              DEJOYMEX Fashion Hub is dedicated to creating elegant and sophisticated fashion pieces tailored to perfection. From exquisite bridal collections and women's wear to children's outfits and ready-to-wear designs, we combine creativity, craftsmanship, and attention to detail to deliver fashion that leaves a lasting impression.
+            </p>
+
+            <!-- Ornamental Divider -->
+            <div class="about__divider about__reveal about__reveal--fade about__reveal--delay-2" aria-hidden="true">
+              <span class="about__divider-diamond"></span>
+            </div>
+
+
+            <!-- Feature Cards -->
+            <div class="about__features" role="list" aria-label="Our key strengths">
+
+              <!-- Feature 1 — Luxury Craftsmanship -->
+              <article class="about__feature-card about__reveal about__reveal--scale about__reveal--delay-1" role="listitem" id="feature-craftsmanship">
+                <div class="about__feature-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                  </svg>
+                </div>
+                <h3 class="about__feature-title">Luxury Craftsmanship</h3>
+                <p class="about__feature-text">Every piece is meticulously handcrafted with precision, ensuring unparalleled quality and artistry.</p>
+              </article>
+
+              <!-- Feature 2 — Custom Tailoring -->
+              <article class="about__feature-card about__reveal about__reveal--scale about__reveal--delay-2" role="listitem" id="feature-tailoring">
+                <div class="about__feature-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l3.77-3.77a6 6 0 01-7.94 7.94l-6.91 6.91a2.12 2.12 0 01-3-3l6.91-6.91a6 6 0 017.94-7.94l-3.76 3.76z"/>
+                  </svg>
+                </div>
+                <h3 class="about__feature-title">Custom Tailoring</h3>
+                <p class="about__feature-text">Bespoke designs made to fit your unique measurements, style, and personality perfectly.</p>
+              </article>
+
+              <!-- Feature 3 — Premium Fabrics -->
+              <article class="about__feature-card about__reveal about__reveal--scale about__reveal--delay-3" role="listitem" id="feature-fabrics">
+                <div class="about__feature-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z"/>
+                  </svg>
+                </div>
+                <h3 class="about__feature-title">Premium Fabrics</h3>
+                <p class="about__feature-text">We source only the finest materials from trusted suppliers, ensuring luxury you can feel.</p>
+              </article>
+
+              <!-- Feature 4 — Timely Delivery -->
+              <article class="about__feature-card about__reveal about__reveal--scale about__reveal--delay-4" role="listitem" id="feature-delivery">
+                <div class="about__feature-icon" aria-hidden="true">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"/>
+                    <polyline points="12 6 12 12 16 14"/>
+                  </svg>
+                </div>
+                <h3 class="about__feature-title">Timely Delivery</h3>
+                <p class="about__feature-text">We honor every deadline, delivering your garments on time without compromising on quality.</p>
+              </article>
+
+            </div>
+
+
+            <!-- Statistics Counter -->
+            <div class="about__stats about__reveal about__reveal--up about__reveal--delay-2" role="list" aria-label="Our achievements">
+
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-number" data-count="500" data-suffix="+" aria-label="Over 500 happy clients">0</span>
+                <span class="about__stat-label">Happy Clients</span>
+              </div>
+
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-number" data-count="1200" data-suffix="+" aria-label="Over 1200 completed designs">0</span>
+                <span class="about__stat-label">Completed Designs</span>
+              </div>
+
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-number" data-count="350" data-suffix="+" aria-label="Over 350 bridal collections">0</span>
+                <span class="about__stat-label">Bridal Collections</span>
+              </div>
+
+              <div class="about__stat" role="listitem">
+                <span class="about__stat-number" data-count="10" data-suffix="+" aria-label="Over 10 years of experience">0</span>
+                <span class="about__stat-label">Years of Experience</span>
+              </div>
+
+            </div>
+
+
+            <!-- Call to Action Buttons -->
+            <div class="about__cta about__reveal about__reveal--up about__reveal--delay-3">
+              <a href="#what-we-do" class="btn btn--primary" id="about-cta-learn">
+                Learn More
+              </a>
+              <a href="#booking" class="btn btn--outline" id="about-cta-appointment">
+                Book Appointment
+              </a>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- What We Do Subsection -->
+        <div id="what-we-do" class="about__what-we-do about__reveal about__reveal--up about__reveal--delay-2" style="margin-top: var(--space-20);">
+          <div class="section-header">
+            <span class="section-header__label">Our Offerings</span>
+            <h3 class="section-header__title">What We Do</h3>
+            <div class="section-header__divider" aria-hidden="true">
+              <span class="section-header__divider-icon">◆</span>
+            </div>
+            <p class="section-header__subtitle">We provide premium fashion services tailored to your personal aesthetic and milestones.</p>
+          </div>
+          
+          <div class="about__services-grid" role="list" aria-label="Our core fashion services">
+            <!-- Service 1: Women's Wear -->
+            <article class="about__service-card" role="listitem">
+              <div class="about__service-card-icon-wrapper" aria-hidden="true">
+                <svg class="about__service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2c1.5 0 2 1 2 2.5S13 7 12 8s-2-2.5-2-3.5S10.5 2 12 2z"></path>
+                  <path d="M6 9l3.5 11h5L18 9c-2 .5-4 .5-6 .5s-4 0-6-.5z"></path>
+                  <path d="M9.5 20h5"></path>
+                </svg>
+              </div>
+              <h4 class="about__service-card-title">Women's Wear</h4>
+              <p class="about__service-card-description">Bespoke gowns, luxury corsetry, tailleur pieces, and daywear designed to flatter the female form with utmost grace.</p>
+            </article>
+
+            <!-- Service 2: Bridal Wear -->
+            <article class="about__service-card" role="listitem">
+              <div class="about__service-card-icon-wrapper" aria-hidden="true">
+                <svg class="about__service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 21.5c-4.5 0-8-2-8-6.5C4 9.5 9 6 12 3c3 3 8 3.5 8 12 0 4.5-3.5 6.5-8 6.5z"></path>
+                  <path d="M12 8c1.5 1.5 2.5 3 2.5 5.5s-1 3-2.5 3-2.5-.5-2.5-3c0-2.5 1-4 2.5-5.5z"></path>
+                </svg>
+              </div>
+              <h4 class="about__service-card-title">Bridal Wear</h4>
+              <p class="about__service-card-description">An exquisite custom bridal journey. Handcrafted wedding gowns, royal reception wear, and bespoke veils designed for your unforgettable moments.</p>
+            </article>
+
+            <!-- Service 3: Children's Wear -->
+            <article class="about__service-card" role="listitem">
+              <div class="about__service-card-icon-wrapper" aria-hidden="true">
+                <svg class="about__service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2a3 3 0 0 0-3 3h6a3 3 0 0 0-3-3z"></path>
+                  <path d="M12 5v4"></path>
+                  <path d="M2 17l10-8 10 8H2z"></path>
+                  <circle cx="12" cy="13" r="1.5"></circle>
+                </svg>
+              </div>
+              <h4 class="about__service-card-title">Children's Wear</h4>
+              <p class="about__service-card-description">Delightful luxury garments for little ones. Premium, comfortable, and tailored kids' wear crafted with skin-friendly fabrics for special occasions.</p>
+            </article>
+
+            <!-- Service 4: Ready-to-Wear -->
+            <article class="about__service-card" role="listitem">
+              <div class="about__service-card-icon-wrapper" aria-hidden="true">
+                <svg class="about__service-card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20.59 13.41l-7.17 7.17a2 2 0 0 1-2.83 0L2 12V2h10l8.59 8.59a2 2 0 0 1 0 2.82z"></path>
+                  <line x1="7" y1="7" x2="7.01" y2="7"></line>
+                </svg>
+              </div>
+              <h4 class="about__service-card-title">Ready-to-Wear</h4>
+              <p class="about__service-card-description">Effortless luxury for your daily wardrobe. Ready-to-wear collections featuring modern silhouettes, premium textiles, and meticulous finishing.</p>
+            </article>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         WHY CHOOSE US — Luxury Card Grid & Trust Strip
+         ============================================================ -->
+    <section id="why-choose-us" class="section section--lg why-us" aria-labelledby="why-us-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header why-us__reveal why-us__reveal--fade">
+          <span class="section-header__label">Why Choose Us</span>
+          <h2 class="section-header__title" id="why-us-heading">Why Clients Trust DEJOYMEX Fashion Hub</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Our commitment to uncompromising quality, haute couture craftsmanship, and absolute customer satisfaction shapes every luxury garment we design.
+          </p>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="why-us__grid" role="list" aria-label="Our core features">
+
+          <!-- Card 1: Premium Craftsmanship -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-1" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 2L8 16"></path>
+                <circle cx="20" cy="4" r="1"></circle>
+                <path d="M20 4c-3-2-6 1-7 4s0 6-3 7c-2 1-4 0-5-2s-1-4 2-5"></path>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">Premium Craftsmanship</h3>
+            <p class="why-us__card-description">
+              Meticulous attention to detail in every seam, fold, and finish, blending ancestral hand-stitching with modern fashion arts.
+            </p>
+          </article>
+
+          <!-- Card 2: Custom Tailoring Excellence -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-2" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 4v16"></path>
+                <path d="M9 20h6"></path>
+                <path d="M12 4c-2.5 0-4 1.5-4 4v5c0 2 1.5 3 4 3s4-1 4-3V8c0-2.5-1.5-4-4-4z"></path>
+                <path d="M8 8c1 1 2.5 1.5 4 1.5s3-.5 4-1.5"></path>
+                <path d="M8 12c1 1 2.5 1.5 4 1.5s3-.5 4-1.5"></path>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">Custom Tailoring Excellence</h3>
+            <p class="why-us__card-description">
+              Garments precision-cut and structured to your exact anatomical measurements, ensuring a silhouette that feels like a second skin.
+            </p>
+          </article>
+
+          <!-- Card 3: High-Quality Fabrics -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-3" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <ellipse cx="12" cy="6" rx="8" ry="3"></ellipse>
+                <path d="M4 6v12c0 1.66 3.58 3 8 3s8-1.34 8-3V6"></path>
+                <path d="M12 9c-4.42 0-8-1.34-8-3"></path>
+                <path d="M12 15c-4.42 0-8-1.34-8-3"></path>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">High-Quality Fabrics</h3>
+            <p class="why-us__card-description">
+              Globally sourced premium textiles—from luxurious silk crepe and rich jacquard to fine lace—selected for supreme handle and drape.
+            </p>
+          </article>
+
+          <!-- Card 4: Bridal Fashion Expertise -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-4" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 8a3 3 0 1 0-3-3"></path>
+                <path d="M12 8v3"></path>
+                <path d="M2 17l10-6 10 6H2z"></path>
+                <line x1="5" y1="17" x2="19" y2="17"></line>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">Bridal Fashion Expertise</h3>
+            <p class="why-us__card-description">
+              An exquisite, bespoke bridal journey. We craft jaw-dropping wedding dresses and royal garments that capture your unique romance.
+            </p>
+          </article>
+
+          <!-- Card 5: Timely Delivery -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-5" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="13" r="8"></circle>
+                <path d="M12 5V2"></path>
+                <path d="M9 2h6"></path>
+                <polyline points="12 9 12 13 15 15"></polyline>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">Timely Delivery</h3>
+            <p class="why-us__card-description">
+              We respect the sanctity of your milestones. Every creation is completed, fitted, and hand-delivered within the agreed timeline.
+            </p>
+          </article>
+
+          <!-- Card 6: Personalized Customer Experience -->
+          <article class="why-us__card why-us__reveal why-us__reveal--up why-us__reveal--delay-6" role="listitem">
+            <div class="why-us__card-icon-wrapper" aria-hidden="true">
+              <svg class="why-us__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 3h12l4 6-10 12L2 9z"></path>
+                <path d="M11 3v18"></path>
+                <path d="M2 9h20"></path>
+                <path d="M6 3l6 6 6-6"></path>
+              </svg>
+            </div>
+            <h3 class="why-us__card-title">Personalized Customer Experience</h3>
+            <p class="why-us__card-description">
+              Private, one-on-one styling sessions with digital sketches and textile swatches, placing your voice at the heart of our creation.
+            </p>
+          </article>
+
+        </div>
+
+        <!-- Trust Elements Strip -->
+        <div class="why-us__trust-strip why-us__reveal why-us__reveal--fade" role="region" aria-label="Key trust markers">
+          <div class="why-us__trust-container">
+            <div class="why-us__trust-item">
+              <span class="why-us__trust-icon" aria-hidden="true">✦</span>
+              <span class="why-us__trust-text">Custom Designs</span>
+            </div>
+            <span class="why-us__trust-separator" aria-hidden="true">◆</span>
+            <div class="why-us__trust-item">
+              <span class="why-us__trust-icon" aria-hidden="true">✦</span>
+              <span class="why-us__trust-text">Bridal Specialists</span>
+            </div>
+            <span class="why-us__trust-separator" aria-hidden="true">◆</span>
+            <div class="why-us__trust-item">
+              <span class="why-us__trust-icon" aria-hidden="true">✦</span>
+              <span class="why-us__trust-text">Quality Assurance</span>
+            </div>
+            <span class="why-us__trust-separator" aria-hidden="true">◆</span>
+            <div class="why-us__trust-item">
+              <span class="why-us__trust-icon" aria-hidden="true">✦</span>
+              <span class="why-us__trust-text">Client Satisfaction</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         STATISTICS & ACHIEVEMENTS — Luxury Milestones & CTA
+         ============================================================ -->
+    <section id="achievements" class="section stats" aria-labelledby="achievements-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header stats__reveal stats__reveal--fade">
+          <span class="section-header__label">Our Achievements</span>
+          <h2 class="section-header__title" id="achievements-heading">Numbers That Reflect Our Excellence</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Every design tells a story, and every satisfied client strengthens our commitment to excellence. Here are some milestones we've proudly achieved.
+          </p>
+        </div>
+
+        <!-- Statistics Grid -->
+        <div class="stats__grid" role="list" aria-label="Our key achievements and milestones">
+
+          <!-- Card 1: Happy Clients -->
+          <article class="stats__card stats__reveal stats__reveal--up stats__reveal--delay-1" role="listitem">
+            <div class="stats__card-icon-wrapper" aria-hidden="true">
+              <svg class="stats__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                <circle cx="9" cy="7" r="4" />
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+              </svg>
+            </div>
+            <span class="stats__card-number" data-count="500" data-suffix="+" aria-label="Over 500 happy clients">0</span>
+            <h3 class="stats__card-title">Happy Clients</h3>
+          </article>
+
+          <!-- Card 2: Outfits Designed -->
+          <article class="stats__card stats__reveal stats__reveal--up stats__reveal--delay-2" role="listitem">
+            <div class="stats__card-icon-wrapper" aria-hidden="true">
+              <svg class="stats__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="6" cy="6" r="3" />
+                <circle cx="6" cy="18" r="3" />
+                <line x1="20" y1="4" x2="8.12" y2="15.88" />
+                <line x1="14.47" y1="14.48" x2="20" y2="20" />
+                <line x1="8.12" y1="8.12" x2="12" y2="12" />
+              </svg>
+            </div>
+            <span class="stats__card-number" data-count="1200" data-suffix="+" aria-label="Over 1200 outfits designed">0</span>
+            <h3 class="stats__card-title">Outfits Designed</h3>
+          </article>
+
+          <!-- Card 3: Bridal Collections -->
+          <article class="stats__card stats__reveal stats__reveal--up stats__reveal--delay-3" role="listitem">
+            <div class="stats__card-icon-wrapper" aria-hidden="true">
+              <svg class="stats__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 4l3 12h14l3-12-6 7-4-7-4 7-6-7z" />
+                <path d="M3 20h18v2H3z" />
+              </svg>
+            </div>
+            <span class="stats__card-number" data-count="250" data-suffix="+" aria-label="Over 250 bridal collections completed">0</span>
+            <h3 class="stats__card-title">Bridal Collections</h3>
+          </article>
+
+          <!-- Card 4: Years of Experience -->
+          <article class="stats__card stats__reveal stats__reveal--up stats__reveal--delay-4" role="listitem">
+            <div class="stats__card-icon-wrapper" aria-hidden="true">
+              <svg class="stats__card-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <span class="stats__card-number" data-count="8" data-suffix="+" aria-label="Over 8 years of excellence">0</span>
+            <h3 class="stats__card-title">Years of Excellence</h3>
+          </article>
+
+        </div>
+
+        <!-- Call-To-Action Block -->
+        <div class="stats__cta stats__reveal stats__reveal--up stats__reveal--delay-5">
+          <h3 class="stats__cta-heading">Become Part of Our Success Story</h3>
+          <p class="stats__cta-text">
+            Book your appointment today and let us create a design that's uniquely yours.
+          </p>
+          <div class="btn-group justify-center">
+            <a href="#booking" class="btn btn--primary" id="stats-cta-book" aria-label="Book an appointment with DEJOYMEX">Book Appointment</a>
+            <a href="#contact" class="btn btn--outline" id="stats-cta-contact" aria-label="Contact DEJOYMEX support team">Contact Us</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         PORTFOLIO / GALLERY — Dynamic Filtering & Showcase Lookbook
+         ============================================================ -->
+    <!-- Anchor offset for Portfolio quick link -->
+    <div id="portfolio" style="position: absolute; transform: translateY(-80px);" aria-hidden="true"></div>
+    <section id="gallery" class="section section--lg portfolio" aria-labelledby="gallery-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header portfolio__reveal portfolio__reveal--fade">
+          <span class="section-header__label">Our Creations</span>
+          <h2 class="section-header__title" id="gallery-heading">Featured Fashion Collections</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Showcase our finest bridal wear, women's fashion, children's outfits, and ready-to-wear collections designed with elegance and precision.
+          </p>
+        </div>
+
+        <!-- Portfolio Dynamic Filters -->
+        <div class="portfolio__filters portfolio__reveal portfolio__reveal--fade portfolio__reveal--delay-1" role="tablist" aria-label="Filter fashion collections">
+          <button type="button" class="portfolio__filter-btn portfolio__filter-btn--active" data-filter="all" role="tab" aria-selected="true" aria-pressed="true">All</button>
+          <button type="button" class="portfolio__filter-btn" data-filter="bridal" role="tab" aria-selected="false" aria-pressed="false">Bridal</button>
+          <button type="button" class="portfolio__filter-btn" data-filter="women" role="tab" aria-selected="false" aria-pressed="false">Women</button>
+          <button type="button" class="portfolio__filter-btn" data-filter="children" role="tab" aria-selected="false" aria-pressed="false">Children</button>
+          <button type="button" class="portfolio__filter-btn" data-filter="ready-to-wear" role="tab" aria-selected="false" aria-pressed="false">Ready-to-Wear</button>
+        </div>
+
+        <!-- Portfolio Lookbook Grid -->
+        <div class="portfolio__grid" role="region" aria-label="Collections gallery" aria-live="polite">
+
+          <!-- Card 1: Bridal -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-1" data-category="bridal">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-bridal-1.png"
+                  alt="A majestic royal ivory white bridal gown with hand-embroidered gold lace and pearls, displayed on a dress form"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Bridal Collection</span>
+                <h3 class="portfolio__card-title">The Regal Bride</h3>
+                <p class="portfolio__card-description">
+                  Cathedral bridal gown intricately adorned with hand-sewn gold lace and pearl beadwork, designed for modern royalty.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about The Regal Bride bridal gown">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2: Women -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-2" data-category="women">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-women-1.png"
+                  alt="A luxurious floor-length emerald green silk velvet evening gown with a high-slit and gold embroidery"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Women's Collection</span>
+                <h3 class="portfolio__card-title">Ethereal Silhouette</h3>
+                <p class="portfolio__card-description">
+                  Sumptuous emerald velvet gown draped to highlight natural curves, featuring delicate gold thread waist borders.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about Ethereal Silhouette evening gown">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3: Children -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-3" data-category="children">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-children-1.png"
+                  alt="A premium gold brocade children's ball gown with floral hand-stitch patterns"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Children's Collection</span>
+                <h3 class="portfolio__card-title">Little Princess Gown</h3>
+                <p class="portfolio__card-description">
+                  Playful yet opulent gold brocade ball dress featuring double-lined hypoallergenic satin lining and custom floral motifs.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about Little Princess children's gown">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4: Ready-to-Wear -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-1" data-category="ready-to-wear">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-rtw-1.png"
+                  alt="A tailored navy blue double-breasted blazer suit with polished brass buttons"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Ready-to-Wear</span>
+                <h3 class="portfolio__card-title">Metropolitan Blazer Suit</h3>
+                <p class="portfolio__card-description">
+                  Sleek double-breasted blazer and trousers constructed from high-grade wool blend, styled with polished gold details.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about Metropolitan Blazer Suit">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 5: Bridal -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-2" data-category="bridal">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-bridal-2.png"
+                  alt="A modern white mermaid bridal dress in fine French lace with open back design"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Bridal Collection</span>
+                <h3 class="portfolio__card-title">Aura of Grace</h3>
+                <p class="portfolio__card-description">
+                  French lace wedding gown hugging the silhouette with a cascading silk tulle mermaid flare and elegant low back.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about Aura of Grace bridal gown">View Details</a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 6: Women -->
+          <div class="portfolio__item portfolio__reveal portfolio__reveal--up portfolio__reveal--delay-3" data-category="women">
+            <article class="portfolio__card" role="listitem">
+              <div class="portfolio__image-wrapper">
+                <img
+                  src="assets/images/portfolio-women-2.png"
+                  alt="A traditional Nigerian corset gown in crimson and gold lace"
+                  class="portfolio__image"
+                  width="480"
+                  height="640"
+                  loading="lazy"
+                />
+                <div class="portfolio__overlay" aria-hidden="true"></div>
+                <div class="portfolio__frame" aria-hidden="true"></div>
+              </div>
+              <div class="portfolio__card-body">
+                <span class="portfolio__card-label">Women's Collection</span>
+                <h3 class="portfolio__card-title">Symphony of Gold Corset</h3>
+                <p class="portfolio__card-description">
+                  Traditional silhouette featuring a modern structured corset bodice, royal lace, and hand-beaded borders.
+                </p>
+                <a href="#contact" class="portfolio__view-link" aria-label="View details about Symphony of Gold Corset dress">View Details</a>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Portfolio Call-To-Action Block -->
+        <div class="portfolio__cta portfolio__reveal portfolio__reveal--up">
+          <h3 class="portfolio__cta-heading">Ready to Create Your Perfect Look?</h3>
+          <div class="btn-group justify-center">
+            <a href="#booking" class="btn btn--primary" id="portfolio-cta-book" aria-label="Book a tailoring appointment">Book Appointment</a>
+            <a href="#booking" class="btn btn--outline" id="portfolio-cta-view" aria-label="View the full design gallery portfolio">View Full Gallery</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SHOP Section Placeholder -->
+    <section id="shop" class="section section--alt" aria-labelledby="shop-heading" style="display: none;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-header__label">Coming Soon</span>
+          <h2 class="section-header__title" id="shop-heading">Online Shop</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">Our online shop is under construction. Stay tuned for exclusive fashion collections.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TESTIMONIALS — Responsive Slider, Trust Strip & CTA
+         ============================================================ -->
+    <section id="testimonials" class="section testimonials" aria-labelledby="testimonials-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header testimonials__reveal testimonials__reveal--fade">
+          <span class="section-header__label">Testimonials</span>
+          <h2 class="section-header__title" id="testimonials-heading">What Our Clients Say</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Our greatest achievement is the satisfaction of our clients. Here's what they have to say about their experience with DEJOYMEX Fashion Hub.
+          </p>
+        </div>
+
+        <!-- Slider Wrapper -->
+        <div class="testimonials__slider-container testimonials__reveal testimonials__reveal--up testimonials__reveal--delay-1">
+          
+          <!-- Navigation Arrows -->
+          <button type="button" class="testimonials__nav-btn testimonials__nav-btn--prev" aria-label="Previous testimonials">
+            <svg class="testimonials__nav-btn-icon" viewBox="0 0 24 24">
+              <path d="M15 19l-7-7 7-7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+          
+          <button type="button" class="testimonials__nav-btn testimonials__nav-btn--next" aria-label="Next testimonials">
+            <svg class="testimonials__nav-btn-icon" viewBox="0 0 24 24">
+              <path d="M9 5l7 7-7 7" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <!-- Slider Viewport -->
+          <div class="testimonials__slider-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Client Testimonials">
+            <div class="testimonials__slider-track">
+
+              <!-- Slide 1: Bride -->
+              <div class="testimonials__slide">
+                <article class="testimonials__card">
+                  <div class="testimonials__card-quote-icon">“</div>
+                  <div class="testimonials__card-content">
+                    <div class="testimonials__stars" aria-label="5 out of 5 stars rating">
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonials__text">
+                      "Finding the perfect wedding gown was my biggest worry, but the team at DEJOYMEX turned it into a magical experience. The intricate hand-embroidery and precision fit of my dress made me feel like royalty. Their dedication to capturing every detail of my vision was truly outstanding."
+                    </p>
+                  </div>
+                  <div class="testimonials__author">
+                    <div class="testimonials__avatar-wrapper">
+                      <img src="assets/images/testimonial-bride.png" alt="Portrait of Sarah Jenkins, a verified bridal client" class="testimonials__avatar" loading="lazy" />
+                    </div>
+                    <div class="testimonials__author-info">
+                      <h3 class="testimonials__client-name">Sarah Jenkins</h3>
+                      <span class="testimonials__client-occasion">Bespoke Bride</span>
+                    </div>
+                    <span class="testimonials__badge">
+                      <svg class="testimonials__badge-icon" viewBox="0 0 24 24">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" fill="none" />
+                      </svg>
+                      Verified Client
+                    </span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Slide 2: Mother -->
+              <div class="testimonials__slide">
+                <article class="testimonials__card">
+                  <div class="testimonials__card-quote-icon">“</div>
+                  <div class="testimonials__card-content">
+                    <div class="testimonials__stars" aria-label="5 out of 5 stars rating">
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonials__text">
+                      "DEJOYMEX Fashion Hub crafted the most beautiful outfits for my children for a special family event. The garments were not only stunning but incredibly comfortable for them to wear all day. The attention to fabric selection and hypoallergenic lining was highly appreciated."
+                    </p>
+                  </div>
+                  <div class="testimonials__author">
+                    <div class="testimonials__avatar-wrapper">
+                      <img src="assets/images/testimonial-mother.png" alt="Portrait of Elena Rostova, a verified children outfits client" class="testimonials__avatar" loading="lazy" />
+                    </div>
+                    <div class="testimonials__author-info">
+                      <h3 class="testimonials__client-name">Elena Rostova</h3>
+                      <span class="testimonials__client-occasion">Birthday Event Outfit</span>
+                    </div>
+                    <span class="testimonials__badge">
+                      <svg class="testimonials__badge-icon" viewBox="0 0 24 24">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" fill="none" />
+                      </svg>
+                      Verified Client
+                    </span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Slide 3: Custom Dress -->
+              <div class="testimonials__slide">
+                <article class="testimonials__card">
+                  <div class="testimonials__card-quote-icon">“</div>
+                  <div class="testimonials__card-content">
+                    <div class="testimonials__stars" aria-label="5 out of 5 stars rating">
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonials__text">
+                      "The quality and fit of my custom-tailored evening gown exceeded all my expectations. Every stitch was flawless, and the fabric selection process made me feel like an active collaborator in creating my dress. I received countless compliments throughout the gala evening!"
+                    </p>
+                  </div>
+                  <div class="testimonials__author">
+                    <div class="testimonials__avatar-wrapper">
+                      <img src="assets/images/testimonial-custom.png" alt="Portrait of Amina Bello, a verified custom evening wear client" class="testimonials__avatar" loading="lazy" />
+                    </div>
+                    <div class="testimonials__author-info">
+                      <h3 class="testimonials__client-name">Amina Bello</h3>
+                      <span class="testimonials__client-occasion">Custom Dress Client</span>
+                    </div>
+                    <span class="testimonials__badge">
+                      <svg class="testimonials__badge-icon" viewBox="0 0 24 24">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" fill="none" />
+                      </svg>
+                      Verified Client
+                    </span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Slide 4: Timely Delivery -->
+              <div class="testimonials__slide">
+                <article class="testimonials__card">
+                  <div class="testimonials__card-quote-icon">“</div>
+                  <div class="testimonials__card-content">
+                    <div class="testimonials__stars" aria-label="5 out of 5 stars rating">
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonials__text">
+                      "I needed a high-quality Metropolitan blazer suit for a last-minute fashion summit, and DEJOYMEX delivered beyond measure. Not only was the craftsmanship impeccable, but the timeline was honored precisely down to the hour. Excellent customer service from start to finish!"
+                    </p>
+                  </div>
+                  <div class="testimonials__author">
+                    <div class="testimonials__avatar-wrapper">
+                      <img src="assets/images/testimonial-rtw.png" alt="Portrait of Victoria Sterling, a verified corporate suit client" class="testimonials__avatar" loading="lazy" />
+                    </div>
+                    <div class="testimonials__author-info">
+                      <h3 class="testimonials__client-name">Victoria Sterling</h3>
+                      <span class="testimonials__client-occasion">Ready-to-Wear Customer</span>
+                    </div>
+                    <span class="testimonials__badge">
+                      <svg class="testimonials__badge-icon" viewBox="0 0 24 24">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" fill="none" />
+                      </svg>
+                      Verified Client
+                    </span>
+                  </div>
+                </article>
+              </div>
+
+              <!-- Slide 5: Coordinated Couple -->
+              <div class="testimonials__slide">
+                <article class="testimonials__card">
+                  <div class="testimonials__card-quote-icon">“</div>
+                  <div class="testimonials__card-content">
+                    <div class="testimonials__stars" aria-label="5 out of 5 stars rating">
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                      <svg class="testimonials__star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                    </div>
+                    <p class="testimonials__text">
+                      "We wanted coordinated traditional corset and blazer outfits for our 15th anniversary celebration. The designers at DEJOYMEX perfectly blended our styles, materials, and colors into two masterpiece garments. We felt incredibly confident and connected wearing their custom work."
+                    </p>
+                  </div>
+                  <div class="testimonials__author">
+                    <div class="testimonials__avatar-wrapper">
+                      <img src="assets/images/testimonial-couple.png" alt="Portrait of David and Clara Mensah, verified couple clients" class="testimonials__avatar" loading="lazy" />
+                    </div>
+                    <div class="testimonials__author-info">
+                      <h3 class="testimonials__client-name">David & Clara Mensah</h3>
+                      <span class="testimonials__client-occasion">Coordinated Outfits Couple</span>
+                    </div>
+                    <span class="testimonials__badge">
+                      <svg class="testimonials__badge-icon" viewBox="0 0 24 24">
+                        <path d="M20 6L9 17l-5-5" stroke="currentColor" fill="none" />
+                      </svg>
+                      Verified Client
+                    </span>
+                  </div>
+                </article>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Pagination Dots -->
+          <div class="testimonials__dots"></div>
+
+        </div>
+
+        <!-- Trust Elements Strip -->
+        <div class="testimonials__trust-strip testimonials__reveal testimonials__reveal--fade testimonials__reveal--delay-2" role="region" aria-label="Key trust markers">
+          <div class="testimonials__trust-container">
+            <div class="testimonials__trust-item">
+              <span class="testimonials__trust-icon" aria-hidden="true">✦</span>
+              <span class="testimonials__trust-text">100% Client Satisfaction</span>
+            </div>
+            <span class="testimonials__trust-separator" aria-hidden="true">◆</span>
+            <div class="testimonials__trust-item">
+              <span class="testimonials__trust-icon" aria-hidden="true">✦</span>
+              <span class="testimonials__trust-text">Premium Craftsmanship</span>
+            </div>
+            <span class="testimonials__trust-separator" aria-hidden="true">◆</span>
+            <div class="testimonials__trust-item">
+              <span class="testimonials__trust-icon" aria-hidden="true">✦</span>
+              <span class="testimonials__trust-text">Custom Designs</span>
+            </div>
+            <span class="testimonials__trust-separator" aria-hidden="true">◆</span>
+            <div class="testimonials__trust-item">
+              <span class="testimonials__trust-icon" aria-hidden="true">✦</span>
+              <span class="testimonials__trust-text">Timely Delivery</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Call-To-Action Block -->
+        <div class="testimonials__cta testimonials__reveal testimonials__reveal--up testimonials__reveal--delay-3">
+          <h3 class="testimonials__cta-heading">Ready to Become Our Next Happy Client?</h3>
+          <div class="btn-group justify-center">
+            <a href="#booking" class="btn btn--primary" id="testimonials-cta-book" aria-label="Book an appointment with DEJOYMEX">Book Appointment</a>
+            <a href="#contact" class="btn btn--outline" id="testimonials-cta-contact" aria-label="Contact DEJOYMEX support team">Contact Us</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         FAQ — Accordion Section
+         ============================================================ -->
+    <section id="faq" class="section faq" aria-labelledby="faq-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header faq__reveal faq__reveal--fade">
+          <span class="section-header__label">Frequently Asked Questions</span>
+          <h2 class="section-header__title" id="faq-heading">Everything You Need to Know</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            We've answered some of the most common questions our clients ask. If you need further assistance, feel free to contact us.
+          </p>
+        </div>
+
+        <!-- Accordion Container -->
+        <div class="faq__accordion-container faq__reveal faq__reveal--up faq__reveal--delay-1">
+
+          <!-- FAQ Item 1 (Expanded by default) -->
+          <div class="faq__item faq__item--active">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="true" aria-controls="faq-answer-1" id="faq-question-1">
+                <span class="faq__title">Do you make custom outfits?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-1" class="faq__content" role="region" aria-labelledby="faq-question-1">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Yes. Every outfit is tailored to your measurements, style, and preferences to ensure a perfect fit.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 2 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+                <span class="faq__title">How long does it take to complete an order?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-2" class="faq__content" role="region" aria-labelledby="faq-question-2">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Production time depends on the outfit and complexity, but most orders are completed within the agreed timeline. Bridal wear may require additional fittings.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 3 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+                <span class="faq__title">Do I need an appointment before visiting?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-3" class="faq__content" role="region" aria-labelledby="faq-question-3">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Appointments are recommended to ensure dedicated consultation time, but walk-in visits are also welcome during business hours.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 4 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+                <span class="faq__title">Do you design bridal gowns?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-4" class="faq__content" role="region" aria-labelledby="faq-question-4">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Absolutely. We specialize in elegant bridal gowns, reception dresses, bridesmaids' dresses, and complete bridal styling.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 5 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+                <span class="faq__title">Do you make children's outfits?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-5" class="faq__content" role="region" aria-labelledby="faq-question-5">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Yes. We create stylish and comfortable outfits for birthdays, weddings, church events, and other special occasions.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 6 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+                <span class="faq__title">What services do you offer?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-6" class="faq__content" role="region" aria-labelledby="faq-question-6">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  We offer Women's Wear, Bridal Wear, Children's Wear, Ready-to-Wear, Fashion Consultation, and Professional Alterations.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 7 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-7" id="faq-question-7">
+                <span class="faq__title">How can I book an appointment?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-7" class="faq__content" role="region" aria-labelledby="faq-question-7">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  You can use the appointment form on this website or contact us directly via WhatsApp or phone.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- FAQ Item 8 -->
+          <div class="faq__item">
+            <h3 class="faq__question">
+              <button type="button" class="faq__header-btn" aria-expanded="false" aria-controls="faq-answer-8" id="faq-question-8">
+                <span class="faq__title">Which payment methods do you accept?</span>
+                <span class="faq__icon-wrapper" aria-hidden="true">
+                  <svg class="faq__icon" viewBox="0 0 24 24">
+                    <polyline points="6 9 12 15 18 9" />
+                  </svg>
+                </span>
+              </button>
+            </h3>
+            <div id="faq-answer-8" class="faq__content" role="region" aria-labelledby="faq-question-8">
+              <div class="faq__content-inner">
+                <p class="faq__text">
+                  Payment details will be provided during consultation. A deposit may be required before production begins.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Call-To-Action Block -->
+        <div class="faq__cta faq__reveal faq__reveal--up faq__reveal--delay-2">
+          <h3 class="faq__cta-heading">Still Have Questions?</h3>
+          <p class="faq__cta-text">
+            Our team is always ready to help you with any enquiries.
+          </p>
+          <div class="btn-group justify-center">
+            <a href="#contact" class="btn btn--outline" id="faq-cta-contact" aria-label="Go to the booking contact form">Contact Us</a>
+            <a href="https://wa.me/2348161224365?text=Hello%20DEJOYMEX%20Fashion%20Hub,%20I'd%20like%20to%20ask%20a%20question." target="_blank" rel="noopener noreferrer" class="btn btn--outline" id="faq-cta-whatsapp" aria-label="Chat with DEJOYMEX support on WhatsApp" style="border-color: #25D366; color: #25D366;">
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PINTEREST INSPIRATION — Interactive Boards Section
+         ============================================================ -->
+    <section id="inspiration" class="section section--alt inspiration" aria-labelledby="inspiration-heading">
+      <div class="container text-center">
+        <div class="faq__cta faq__reveal faq__reveal--up faq__reveal--delay-1" style="margin-top: 0; margin-bottom: 0;">
+          <span class="section-header__label">Fashion Boards</span>
+          <h2 class="section-header__title" id="inspiration-heading" style="margin-bottom: var(--space-4); font-family: var(--font-heading); font-weight: var(--weight-medium); color: var(--text-heading); font-size: var(--text-3xl);">Need Fashion Inspiration?</h2>
+          <div class="section-header__divider" aria-hidden="true" style="margin-bottom: var(--space-6);">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="faq__cta-text mx-auto" style="max-width: 600px; margin-bottom: var(--space-8);">
+            Not sure where to start? Browse our curated collections on Pinterest to find style ideas, fabrics, and necklines that speak to you.
+          </p>
+          <div class="btn-group justify-center">
+            <a href="https://pin.it/3cvF3swEy" target="_blank" rel="noopener noreferrer" class="btn btn--primary" id="pinterest-browse-btn" aria-label="Browse Pinterest Collections (opens in a new tab)">
+              Browse Pinterest Collections
+            </a>
+            <a href="#booking" class="btn btn--outline" id="pinterest-booking-btn" aria-label="Book a consultation appointment">
+              Book Appointment
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         BOOK AN APPOINTMENT — Luxury Form & Info Panel
+         ============================================================ -->
+    <section id="booking" class="section booking" aria-labelledby="booking-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header booking__reveal booking__reveal--fade">
+          <span class="section-header__label">Book an Appointment</span>
+          <h2 class="section-header__title" id="booking-heading">Let's Create Something Beautiful Together</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Whether you're preparing for a wedding, a special event, or updating your wardrobe, we're here to bring your vision to life. Schedule your consultation today.
+          </p>
+        </div>
+
+        <!-- Grid Layout -->
+        <div class="booking__grid">
+
+          <!-- Left Column: Illustration & Benefits -->
+          <div class="booking__info-column booking__reveal booking__reveal--up booking__reveal--delay-1">
+            <div class="booking__image-wrapper">
+              <img src="assets/images/booking-hero.png" alt="Haute couture luxury wedding gown fashion sketch on a dress form mannequin" class="booking__image" loading="lazy" width="480" height="640" />
+            </div>
+
+            <!-- Benefits List -->
+            <div class="booking__benefits" role="list" aria-label="Why book a consultation with us">
+              <div class="booking__benefit-item" role="listitem">
+                <span class="booking__benefit-icon" aria-hidden="true">✦</span>
+                <span>Personalized Consultation</span>
+              </div>
+              <div class="booking__benefit-item" role="listitem">
+                <span class="booking__benefit-icon" aria-hidden="true">✦</span>
+                <span>Custom Measurements</span>
+              </div>
+              <div class="booking__benefit-item" role="listitem">
+                <span class="booking__benefit-icon" aria-hidden="true">✦</span>
+                <span>Premium Craftsmanship</span>
+              </div>
+              <div class="booking__benefit-item" role="listitem">
+                <span class="booking__benefit-icon" aria-hidden="true">✦</span>
+                <span>Flexible Appointment Scheduling</span>
+              </div>
+            </div>
+
+            <!-- Info Panel -->
+            <div class="booking__info-panel" role="region" aria-label="Appointment details">
+              <div class="booking__info-row">
+                <svg class="booking__info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                </svg>
+                <span>Consultation Duration: 30–60 Minutes</span>
+              </div>
+              <div class="booking__info-row">
+                <svg class="booking__info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+                <span>Response Time: Within 24 Hours</span>
+              </div>
+              <div class="booking__info-row">
+                <svg class="booking__info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                </svg>
+                <span>WhatsApp Support Available</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Booking Form -->
+          <div class="booking__form-column booking__reveal booking__reveal--up booking__reveal--delay-2">
+            <div class="booking__form-card">
+              
+              <!-- Form Inner View -->
+              <div class="booking__form-inner">
+                <form id="booking-form" novalidate>
+                  <div class="booking__form-row">
+                    
+                    <!-- Full Name -->
+                    <div class="booking__form-group">
+                      <label for="booking-name" class="booking__label">Full Name *</label>
+                      <input type="text" id="booking-name" name="fullname" class="booking__input" placeholder="e.g., Jane Doe" required aria-required="true" aria-invalid="false" aria-describedby="error-name" />
+                      <span class="booking__error-message" id="error-name" role="alert">Please enter your full name (minimum 3 characters).</span>
+                    </div>
+                    
+                    <!-- Phone Number -->
+                    <div class="booking__form-group">
+                      <label for="booking-phone" class="booking__label">Phone Number *</label>
+                      <input type="tel" id="booking-phone" name="phone" class="booking__input" placeholder="e.g., +234..." required aria-required="true" aria-invalid="false" aria-describedby="error-phone" />
+                      <span class="booking__error-message" id="error-phone" role="alert">Please enter a valid phone number (minimum 7 digits).</span>
+                    </div>
+
+                    <!-- Email Address (Optional) -->
+                    <div class="booking__form-group booking__form-group--full">
+                      <label for="booking-email" class="booking__label">Email Address (Optional)</label>
+                      <input type="email" id="booking-email" name="email" class="booking__input" placeholder="e.g., jane@example.com" aria-invalid="false" aria-describedby="error-email" />
+                      <span class="booking__error-message" id="error-email" role="alert">Please enter a valid email address.</span>
+                    </div>
+
+                    <!-- Select Service -->
+                    <div class="booking__form-group booking__form-group--full">
+                      <label for="booking-service" class="booking__label">Select Service *</label>
+                      <select id="booking-service" name="service" class="booking__select" required aria-required="true" aria-invalid="false" aria-describedby="error-service">
+                        <option value="" disabled selected>Choose a fashion service...</option>
+                        <option value="womens-wear">Women's Wear</option>
+                        <option value="bridal-wear">Bridal Wear</option>
+                        <option value="childrens-wear">Children's Wear</option>
+                        <option value="ready-to-wear">Ready-to-Wear</option>
+                        <option value="fashion-consultation">Fashion Consultation</option>
+                        <option value="alterations">Alterations</option>
+                      </select>
+                      <span class="booking__error-message" id="error-service" role="alert">Please choose a fashion service.</span>
+                    </div>
+
+                    <!-- Appointment Date -->
+                    <div class="booking__form-group">
+                      <label for="booking-date" class="booking__label">Preferred Date *</label>
+                      <input type="date" id="booking-date" name="date" class="booking__input" required aria-required="true" aria-invalid="false" aria-describedby="error-date" />
+                      <span class="booking__error-message" id="error-date" role="alert">Please select a valid future date.</span>
+                    </div>
+
+                    <!-- Appointment Time -->
+                    <div class="booking__form-group">
+                      <label for="booking-time" class="booking__label">Preferred Time *</label>
+                      <select id="booking-time" name="time" class="booking__select" required aria-required="true" aria-invalid="false" aria-describedby="error-time">
+                        <option value="" disabled selected>Select time slot...</option>
+                        <option value="morning-1">Morning (09:00 AM - 11:00 AM)</option>
+                        <option value="morning-2">Midday (11:00 AM - 01:00 PM)</option>
+                        <option value="afternoon-1">Early Afternoon (01:00 PM - 03:00 PM)</option>
+                        <option value="afternoon-2">Late Afternoon (03:00 PM - 05:00 PM)</option>
+                      </select>
+                      <span class="booking__error-message" id="error-time" role="alert">Please select a preferred time slot.</span>
+                    </div>
+
+                    <!-- Style Inspiration Section -->
+                    <div class="booking__form-group booking__form-group--full booking__inspiration-section">
+                      <h4 class="booking__inspiration-title">Style Inspiration</h4>
+                      
+                      <!-- Pinterest Link -->
+                      <div class="booking__inspiration-field" style="margin-bottom: var(--space-4);">
+                        <label for="booking-pinterest" class="booking__label">Pinterest Link (Optional)</label>
+                        <input type="url" id="booking-pinterest" name="pinterest" class="booking__input" placeholder="e.g., https://pinterest.com/..." aria-invalid="false" />
+                      </div>
+
+                      <!-- Upload Image -->
+                      <div class="booking__inspiration-field" style="margin-bottom: var(--space-4);">
+                        <label for="booking-image" class="booking__label">Upload Inspiration Image (Optional - max 1)</label>
+                        <input type="file" id="booking-image" name="inspiration_image" class="booking__input" accept="image/*" aria-invalid="false" style="padding-top: var(--space-2); padding-bottom: var(--space-2);" />
+                        <span class="booking__file-tip">Supported formats: JPG, PNG. Max size: 5MB. Only 1 file allowed.</span>
+                      </div>
+
+                      <!-- Checkboxes: Overall Style, Sleeve, Neckline, Fabric, Color -->
+                      <div class="booking__inspiration-field">
+                        <span class="booking__label" style="display: block; margin-bottom: var(--space-2);">Areas of Inspiration:</span>
+                        <div class="booking__checkbox-grid">
+                          <label class="booking__checkbox-label">
+                            <input type="checkbox" name="inspiration_aspect" value="Overall Style" class="booking__checkbox" />
+                            <span>Overall Style</span>
+                          </label>
+                          <label class="booking__checkbox-label">
+                            <input type="checkbox" name="inspiration_aspect" value="Sleeve" class="booking__checkbox" />
+                            <span>Sleeve</span>
+                          </label>
+                          <label class="booking__checkbox-label">
+                            <input type="checkbox" name="inspiration_aspect" value="Neckline" class="booking__checkbox" />
+                            <span>Neckline</span>
+                          </label>
+                          <label class="booking__checkbox-label">
+                            <input type="checkbox" name="inspiration_aspect" value="Fabric" class="booking__checkbox" />
+                            <span>Fabric</span>
+                          </label>
+                          <label class="booking__checkbox-label">
+                            <input type="checkbox" name="inspiration_aspect" value="Color" class="booking__checkbox" />
+                            <span>Color</span>
+                          </label>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Additional Notes -->
+                    <div class="booking__form-group booking__form-group--full">
+                      <label for="booking-notes" class="booking__label">Additional Notes</label>
+                      <textarea id="booking-notes" name="notes" class="booking__textarea" placeholder="Share any specific design preferences, measurements or ideas..."></textarea>
+                    </div>
+
+                  </div>
+
+                  <!-- Submit button with loading spinner -->
+                  <button type="submit" class="btn btn--primary btn--full booking__submit-btn" aria-label="Book your fashion consultation appointment">
+                    <span class="booking__submit-text">Book Appointment</span>
+                    <span class="booking__submit-spinner" aria-hidden="true"></span>
+                  </button>
+
+                  <!-- WhatsApp Secondary Button -->
+                  <a href="https://wa.me/2348161224365?text=Hello%20DEJOYMEX%20Fashion%20Hub,%20I'd%20like%20to%20book%20a%20luxury%20fashion%20consultation." target="_blank" rel="noopener noreferrer" class="btn btn--outline booking__whatsapp-btn" id="booking-whatsapp" aria-label="Chat with DEJOYMEX support on WhatsApp">
+                    Chat on WhatsApp
+                  </a>
+
+                </form>
+              </div>
+
+              <!-- Success State Overlay (Swapped on Submit) -->
+              <div class="booking__success-inner" aria-live="polite">
+                <div class="booking__success-icon-wrapper">
+                  <svg class="booking__success-icon" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <h3 class="booking__success-title">Booking Requested</h3>
+                <p class="booking__success-text">
+                  Thank you. We have received your consultation details. Our team will review and confirm your slot within 24 hours.
+                </p>
+
+                <!-- Summary Receipt Panel -->
+                <div class="booking__success-details">
+                  <div class="booking__success-detail-row">
+                    <span class="booking__success-detail-label">Client Name:</span>
+                    <span class="booking__success-detail-val" id="receipt-name">-</span>
+                  </div>
+                  <div class="booking__success-detail-row">
+                    <span class="booking__success-detail-label">Service:</span>
+                    <span class="booking__success-detail-val" id="receipt-service">-</span>
+                  </div>
+                  <div class="booking__success-detail-row">
+                    <span class="booking__success-detail-label">Date:</span>
+                    <span class="booking__success-detail-val" id="receipt-date">-</span>
+                  </div>
+                  <div class="booking__success-detail-row">
+                    <span class="booking__success-detail-label">Time Slot:</span>
+                    <span class="booking__success-detail-val" id="receipt-time">-</span>
+                  </div>
+                  <div class="booking__success-detail-row" id="receipt-row-pinterest" style="display: none;">
+                    <span class="booking__success-detail-label">Pinterest Link:</span>
+                    <span class="booking__success-detail-val"><a id="receipt-pinterest" href="#" target="_blank" style="color: var(--color-gold); text-decoration: underline; word-break: break-all;">-</a></span>
+                  </div>
+                  <div class="booking__success-detail-row" id="receipt-row-image" style="display: none;">
+                    <span class="booking__success-detail-label">Inspiration Image:</span>
+                    <span class="booking__success-detail-val" id="receipt-image">-</span>
+                  </div>
+                  <div class="booking__success-detail-row" id="receipt-row-aspects" style="display: none;">
+                    <span class="booking__success-detail-label">Inspiration Areas:</span>
+                    <span class="booking__success-detail-val" id="receipt-aspects">-</span>
+                  </div>
+                  <div class="booking__success-detail-row" id="receipt-row-notes" style="display: none;">
+                    <span class="booking__success-detail-label">Additional Notes:</span>
+                    <span class="booking__success-detail-val" id="receipt-notes" style="white-space: pre-wrap;">-</span>
+                  </div>
+                </div>
+
+                <!-- Book another button -->
+                <button type="button" class="btn btn--outline" id="booking-reset-btn" aria-label="Book another appointment">
+                  Book Another Session
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT US — Detail Cards, Validated Form & Google Map
+         ============================================================ -->
+    <section id="contact" class="section contact" aria-labelledby="contact-heading">
+      <div class="container">
+
+        <!-- Section Header -->
+        <div class="section-header contact__reveal contact__reveal--fade">
+          <span class="section-header__label">Contact Us</span>
+          <h2 class="section-header__title" id="contact-heading">Let's Bring Your Fashion Vision to Life</h2>
+          <div class="section-header__divider" aria-hidden="true">
+            <span class="section-header__divider-icon">◆</span>
+          </div>
+          <p class="section-header__subtitle">
+            Whether you're planning your dream wedding outfit, a custom design, or updating your wardrobe, we'd love to hear from you. Reach out today and let's create something extraordinary together.
+          </p>
+        </div>
+
+        <!-- Contact Grid -->
+        <div class="contact__grid">
+
+          <!-- Left Column: Contact Cards & Social Area -->
+          <div class="contact__info-column contact__reveal contact__reveal--up contact__reveal--delay-1">
+            <div class="contact__info-card">
+
+              <!-- Phone Number -->
+              <div class="contact__info-item">
+                <div class="contact__info-icon-wrapper" aria-hidden="true">
+                  <svg class="contact__info-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                  </svg>
+                </div>
+                <div class="contact__info-text">
+                  <span class="contact__info-title">Phone Number</span>
+                  <span class="contact__info-val"><a href="tel:+2348161224365">+234 816 122 4365</a></span>
+                </div>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="contact__info-item">
+                <div class="contact__info-icon-wrapper" aria-hidden="true">
+                  <svg class="contact__info-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                  </svg>
+                </div>
+                <div class="contact__info-text">
+                  <span class="contact__info-title">WhatsApp</span>
+                  <span class="contact__info-val"><a href="tel:+2348161224365">+234 816 122 4365</a></span>
+                  <a href="https://wa.me/2348161224365?text=Hello%20DEJOYMEX%20Fashion%20Hub,%20I'd%20like%20to%20inquire%20about%20your%20luxury%20fashion%20services." target="_blank" rel="noopener noreferrer" class="contact__card-whatsapp-btn" aria-label="Chat with DEJOYMEX support on WhatsApp">
+                    <!-- WhatsApp Mini SVG Icon -->
+                    <svg class="contact__card-whatsapp-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                    </svg>
+                    Chat on WhatsApp
+                  </a>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="contact__info-item">
+                <div class="contact__info-icon-wrapper" aria-hidden="true">
+                  <svg class="contact__info-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L22 8m-2 11H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2z" />
+                  </svg>
+                </div>
+                <div class="contact__info-text">
+                  <span class="contact__info-title">Email Address</span>
+                  <span class="contact__info-val"><a href="mailto:info@dejoymexfashionhub.com">info@dejoymexfashionhub.com</a></span>
+                </div>
+              </div>
+
+              <!-- Address -->
+              <div class="contact__info-item">
+                <div class="contact__info-icon-wrapper" aria-hidden="true">
+                  <svg class="contact__info-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                  </svg>
+                </div>
+                <div class="contact__info-text">
+                  <span class="contact__info-title">📍 <strong>Address</strong></span>
+                  <span class="contact__info-val">
+                    <strong>DEJOYMEX FASHION HUB</strong><br>
+                    14, Oresegun Crescent<br>
+                    Bariga, Lagos, Nigeria
+                  </span>
+                </div>
+              </div>
+
+              <!-- Business Hours -->
+              <div class="contact__info-item">
+                <div class="contact__info-icon-wrapper" aria-hidden="true">
+                  <svg class="contact__info-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                </div>
+                <div class="contact__info-text">
+                  <span class="contact__info-title">Business Hours</span>
+                  <span class="contact__info-val">Monday – Saturday: 9:00 AM – 6:00 PM <br> Sunday: Closed</span>
+                </div>
+              </div>
+
+              <!-- Social Media Area -->
+              <div class="contact__social-panel">
+                <span class="contact__social-title">Follow Our Journey</span>
+                <div class="contact__social-links">
+                  <!-- Facebook -->
+                  <button type="button" class="contact__social-btn" aria-label="Follow DEJOYMEX on Facebook">
+                    <svg class="contact__social-icon" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                  </button>
+                  <!-- Instagram -->
+                  <button type="button" class="contact__social-btn" aria-label="Follow DEJOYMEX on Instagram">
+                    <svg class="contact__social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                  </button>
+                  <!-- TikTok -->
+                  <button type="button" class="contact__social-btn" aria-label="Follow DEJOYMEX on TikTok">
+                    <svg class="contact__social-icon" viewBox="0 0 24 24"><path d="M12.525.01c1.306-.022 2.545.405 3.517 1.157.854.654 1.54 1.554 1.834 2.585.342 1.179.314 2.457.29 3.684-.794.004-1.586-.002-2.38.002-.016-.867-.282-1.776-.893-2.395-.533-.518-1.3-.772-2.025-.662-.897.106-1.684.82-1.895 1.7-.272 1.009-.072 2.155.577 2.966.697.886 1.854 1.308 2.946 1.056.9-.22 1.63-.948 1.894-1.82.02-.32.038-.642.062-.962h2.388c-.027 1.196-.282 2.433-.966 3.424-.9 1.258-2.378 2.05-3.923 2.083-1.642.05-3.32-.612-4.385-1.88-1.127-1.303-1.43-3.27-1.026-4.92C9.07 2.656 10.635.803 12.525.01z"/></svg>
+                  </button>
+                  <!-- YouTube -->
+                  <button type="button" class="contact__social-btn" aria-label="Follow DEJOYMEX on YouTube">
+                    <svg class="contact__social-icon" viewBox="0 0 24 24"><path d="M23.498 6.163c-.272-1.029-1.078-1.839-2.103-2.111C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.395.552c-1.025.272-1.83 1.082-2.103 2.111C0 8.07 0 12 0 12s0 3.93.502 5.837c.272 1.029 1.078 1.839 2.103 2.111C4.5 20.5 12 20.5 12 20.5s7.5 0 9.395-.552c1.025-.272 1.83-1.082 2.103-2.111C24 15.93 24 12 24 12s0-3.93-.502-5.837zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                  </button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- Right Column: Contact Form -->
+          <div class="contact__form-column contact__reveal contact__reveal--up contact__reveal--delay-2">
+            <div class="contact__form-card">
+              
+              <!-- Form Inner View -->
+              <div class="contact__form-inner">
+                <form id="contact-form" novalidate>
+                  <div class="contact__form-row">
+                    
+                    <!-- Full Name -->
+                    <div class="contact__form-group">
+                      <label for="contact-name" class="contact__label">Full Name *</label>
+                      <input type="text" id="contact-name" name="fullname" class="contact__input" placeholder="e.g., Jane Doe" required aria-required="true" aria-invalid="false" aria-describedby="error-contact-name" />
+                      <span class="contact__error-message" id="error-contact-name" role="alert">Please enter your full name (minimum 3 characters).</span>
+                    </div>
+
+                    <!-- Phone Number -->
+                    <div class="contact__form-group">
+                      <label for="contact-phone" class="contact__label">Phone Number *</label>
+                      <input type="tel" id="contact-phone" name="phone" class="contact__input" placeholder="e.g., +234..." required aria-required="true" aria-invalid="false" aria-describedby="error-contact-phone" />
+                      <span class="contact__error-message" id="error-contact-phone" role="alert">Please enter a valid phone number (minimum 7 digits).</span>
+                    </div>
+
+                    <!-- Email Address -->
+                    <div class="contact__form-group contact__form-group--full">
+                      <label for="contact-email" class="contact__label">Email Address *</label>
+                      <input type="email" id="contact-email" name="email" class="contact__input" placeholder="e.g., jane@example.com" required aria-required="true" aria-invalid="false" aria-describedby="error-contact-email" />
+                      <span class="contact__error-message" id="error-contact-email" role="alert">Please enter a valid email address.</span>
+                    </div>
+
+                    <!-- Subject -->
+                    <div class="contact__form-group contact__form-group--full">
+                      <label for="contact-subject" class="contact__label">Subject *</label>
+                      <input type="text" id="contact-subject" name="subject" class="contact__input" placeholder="How can we help you?" required aria-required="true" aria-invalid="false" aria-describedby="error-contact-subject" />
+                      <span class="contact__error-message" id="error-contact-subject" role="alert">Please enter a subject (minimum 3 characters).</span>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="contact__form-group contact__form-group--full">
+                      <label for="contact-message" class="contact__label">Message *</label>
+                      <textarea id="contact-message" name="message" class="contact__textarea" placeholder="Write your message details here..." required aria-required="true" aria-invalid="false" aria-describedby="error-contact-message"></textarea>
+                      <span class="contact__error-message" id="error-contact-message" role="alert">Please enter your message (minimum 10 characters).</span>
+                    </div>
+
+                  </div>
+
+                  <!-- Submit button -->
+                  <button type="submit" class="btn btn--primary btn--full contact__submit-btn" aria-label="Send message to DEJOYMEX">
+                    <span class="contact__submit-text">Send Message</span>
+                    <span class="contact__submit-spinner" aria-hidden="true"></span>
+                  </button>
+
+                  <!-- Secondary Book Appointment button -->
+                  <a href="#booking" class="btn btn--outline btn--full contact__book-btn" aria-label="Book tailoring consultation appointment">
+                    Book Appointment
+                  </a>
+
+                </form>
+              </div>
+
+              <!-- Success Card overlay -->
+              <div class="contact__success-inner" aria-live="polite">
+                <div class="contact__success-icon-wrapper">
+                  <svg class="contact__success-icon" viewBox="0 0 24 24">
+                    <polyline points="20 6 9 17 4 12" />
+                  </svg>
+                </div>
+                <h3 class="contact__success-title">Message Sent</h3>
+                <p class="contact__success-text">
+                  Thank you. Your message has been received successfully. Our team will review and respond to your enquiry within 24 hours.
+                </p>
+                <button type="button" class="btn btn--outline" id="contact-reset-btn" aria-label="Send another message">
+                  Send Another Message
+                </button>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Google Map Section below details -->
+        <div class="contact__map-container contact__reveal contact__reveal--up contact__reveal--delay-3">
+          <div class="contact__map-wrapper">
+            <iframe 
+              class="contact__map-iframe"
+              src="https://maps.google.com/maps?q=14,%20Oresegun%20Crescent,%20Bariga,%20Lagos,%20Nigeria&amp;t=&amp;z=15&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="DEJOYMEX Fashion Hub Location Map in Bariga, Lagos"
+            ></iframe>
+          </div>
+          <div class="contact__map-actions text-center mt-4">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=14,+Oresegun+Crescent,+Bariga,+Lagos,+Nigeria" target="_blank" rel="noopener noreferrer" class="btn btn--outline" id="get-directions-btn" aria-label="Get directions to DEJOYMEX Fashion Hub on Google Maps">
+              Get Directions
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer-section" role="contentinfo">
+    <div class="container">
+
+      <!-- Newsletter Subscription Banner -->
+      <div class="footer__newsletter footer__reveal footer__reveal--up">
+        <h2 class="footer__newsletter-heading">Stay Inspired by Luxury Fashion</h2>
+        <p class="footer__newsletter-text">
+          Subscribe to receive fashion tips, new collections, exclusive offers, and styling inspiration.
+        </p>
+        <form id="footer-newsletter-form" class="footer__newsletter-form" novalidate>
+          <div class="footer__newsletter-group">
+            <label for="newsletter-email" class="sr-only">Email Address</label>
+            <input
+              type="email"
+              id="newsletter-email"
+              name="email"
+              class="footer__newsletter-input"
+              placeholder="Enter your email address"
+              required
+              aria-required="true"
+              aria-label="Email address for newsletter"
+            />
+            <button type="submit" class="btn btn--primary footer__newsletter-btn" aria-label="Subscribe to newsletter">
+              Subscribe
+            </button>
+          </div>
+          <!-- Dynamic feedback container for accessibility -->
+          <div id="newsletter-status" class="footer__newsletter-status" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <!-- Main Footer Columns -->
+      <div class="grid grid--4 footer__main">
+
+        <!-- Column 1: Brand -->
+        <div class="footer__col">
+          <h3 class="footer__brand-title">DEJOYMEX <span>Fashion Hub</span></h3>
+          <p class="footer__brand-desc">
+            Step into a world of bespoke tailoring, exquisite bridal wear, and timeless elegance. We craft luxury fashion that defines your unique style.
+          </p>
+          <p class="footer__craftsmanship">
+            Every stitch a testament to luxury. Every detail crafted to perfection.
+          </p>
+          <div class="footer__social-links">
+            <a href="#" class="footer__social-link" aria-label="Follow DEJOYMEX on Instagram" target="_blank" rel="noopener noreferrer">
+              <svg class="footer__social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Follow DEJOYMEX on Facebook" target="_blank" rel="noopener noreferrer">
+              <svg class="footer__social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Follow DEJOYMEX on Pinterest" target="_blank" rel="noopener noreferrer">
+              <svg class="footer__social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.162 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146 1.124.347 2.317.535 3.554.535 6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z"/>
+              </svg>
+            </a>
+            <a href="#" class="footer__social-link" aria-label="Follow DEJOYMEX on TikTok" target="_blank" rel="noopener noreferrer">
+              <svg class="footer__social-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.525.01c1.306-.022 2.545.405 3.517 1.157.854.654 1.54 1.554 1.834 2.585.342 1.179.314 2.457.29 3.684-.794.004-1.586-.002-2.38.002-.016-.867-.282-1.776-.893-2.395-.533-.518-1.3-.772-2.025-.662-.897.106-1.684.82-1.895 1.7-.272 1.009-.072 2.155.577 2.966.697.886 1.854 1.308 2.946 1.056.9-.22 1.63-.948 1.894-1.82.02-.32.038-.642.062-.962h2.388c-.027 1.196-.282 2.433-.966 3.424-.9 1.258-2.378 2.05-3.923 2.083-1.642.05-3.32-.612-4.385-1.88-1.127-1.303-1.43-3.27-1.026-4.92C9.07 2.656 10.635.803 12.525.01z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Column 2: Quick Links -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Quick Links</h3>
+          <ul class="footer__links-list">
+            <li class="footer__link-item"><a href="#home" class="footer__link">Home</a></li>
+            <li class="footer__link-item"><a href="#about" class="footer__link">About Us</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Services</a></li>
+            <li class="footer__link-item"><a href="#portfolio" class="footer__link">Portfolio</a></li>
+            <li class="footer__link-item"><a href="#gallery" class="footer__link">Gallery</a></li>
+            <li class="footer__link-item"><a href="#testimonials" class="footer__link">Testimonials</a></li>
+            <li class="footer__link-item"><a href="#contact" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Our Services -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Our Services</h3>
+          <ul class="footer__links-list">
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Women's Wear</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Bridal Wear</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Children's Wear</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Ready-to-Wear</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Fashion Consultation</a></li>
+            <li class="footer__link-item"><a href="#what-we-do" class="footer__link">Alterations</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 4: Contact -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Contact Us</h3>
+          <div class="footer__contact-list">
+            <!-- Phone -->
+            <div class="footer__contact-item">
+              <div class="footer__contact-icon-wrapper" aria-hidden="true">
+                <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                </svg>
+              </div>
+              <div class="footer__contact-text">
+                <a href="tel:+2348161224365">+234 816 122 4365</a>
+              </div>
+            </div>
+            <!-- WhatsApp -->
+            <div class="footer__contact-item">
+              <div class="footer__contact-icon-wrapper" aria-hidden="true">
+                <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" />
+                </svg>
+              </div>
+              <div class="footer__contact-text">
+                <a href="https://wa.me/2348161224365?text=Hello%20DEJOYMEX%20Fashion%20Hub,%20I'd%20like%20to%20inquire%20about%20your%20luxury%20fashion%20services." target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a>
+              </div>
+            </div>
+            <!-- Email -->
+            <div class="footer__contact-item">
+              <div class="footer__contact-icon-wrapper" aria-hidden="true">
+                <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L22 8m-2 11H4a2 2 0 01-2-2V8a2 2 0 012-2h16a2 2 0 012 2v10a2 2 0 01-2 2z" />
+                </svg>
+              </div>
+              <div class="footer__contact-text">
+                <a href="mailto:info@dejoymexfashionhub.com">info@dejoymexfashionhub.com</a>
+              </div>
+            </div>
+            <!-- Address -->
+            <div class="footer__contact-item">
+              <div class="footer__contact-icon-wrapper" aria-hidden="true">
+                <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                </svg>
+              </div>
+              <div class="footer__contact-text">
+                DEJOYMEX FASHION HUB<br>
+                14, Oresegun Crescent<br>
+                Bariga, Lagos, Nigeria
+              </div>
+            </div>
+            <!-- Business Hours -->
+            <div class="footer__contact-item">
+              <div class="footer__contact-icon-wrapper" aria-hidden="true">
+                <svg class="footer__contact-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div class="footer__contact-text">
+                Monday – Saturday:<br>9:00 AM – 6:00 PM<br>Sunday: Closed
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Ornament Divider -->
+      <div class="ornament footer__bottom-divider" aria-hidden="true">
+        <span class="ornament__diamond"></span>
+      </div>
+
+      <!-- Bottom Footer (Copyright & Policies) -->
+      <div class="footer__bottom">
+        <div class="footer__brand-copyright">
+          <p class="footer__copyright">
+            &copy; 2026 DEJOYMEX FASHION HUB. All rights reserved.
+          </p>
+          <p class="footer__designed-by">
+            Designed with ❤️ for DEJOYMEX FASHION HUB
+          </p>
+        </div>
+        <div class="footer__policy-links">
+          <a href="#privacy" class="footer__policy-link">Privacy Policy</a>
+          <a href="#terms" class="footer__policy-link">Terms & Conditions</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       FLOATING INTERACTIVE UI (WhatsApp & Back-to-Top)
+       ============================================================ -->
+  <!-- Floating WhatsApp button -->
+  <a
+    href="https://wa.me/2348161224365?text=Hello%20DEJOYMEX%20Fashion%20Hub,%20I'd%20like%20to%20inquire%20about%20your%20luxury%20fashion%20services."
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+  >
+    <div class="whatsapp-float__badge" aria-hidden="true">
+      <span class="whatsapp-float__text">Chat With Us</span>
+    </div>
+    <div class="whatsapp-float__icon-wrapper">
+      <svg class="whatsapp-float__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+      </svg>
+    </div>
+  </a>
+
+  <!-- Floating Back-to-Top button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Scroll back to top" title="Scroll back to top">
+    <svg class="back-to-top__icon" viewBox="0 0 24 24">
+      <polyline points="18 15 12 9 6 15" />
+    </svg>
+  </button>
+
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="assets/js/app.js"></script>
+
+</body>
+</html>
+

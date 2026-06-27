@@ -1,0 +1,1065 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <!-- ============================================================
+       DEJOYMEX FASHION HUB — Foundation Showcase
+       ============================================================
+       This page is a living style guide that demonstrates all
+       design system components, tokens, and patterns.
+       NOT a production page — used for development reference.
+       ============================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="DEJOYMEX FASHION HUB — Design System Foundation Showcase. A luxury fashion brand crafting elegance and defining style.">
+  <meta name="theme-color" content="#D4AF37">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>DEJOYMEX FASHION HUB — Design System</title>
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <!-- Google Fonts — Playfair Display + Lora -->
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,700&display=swap" rel="stylesheet">
+
+  <!-- Master Stylesheet -->
+  <link rel="stylesheet" href="assets/css/main.css">
+
+  <!-- Showcase-specific styles -->
+  <style>
+    /* ---- Showcase Page Styles (not part of the design system) ---- */
+
+    .showcase-nav {
+      position: sticky;
+      top: 0;
+      z-index: var(--z-sticky);
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-subtle);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: var(--space-3) 0;
+    }
+
+    .showcase-nav__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-3);
+    }
+
+    .showcase-nav__brand {
+      font-family: var(--font-heading);
+      font-size: var(--text-lg);
+      font-weight: var(--weight-bold);
+      color: var(--color-gold);
+      letter-spacing: var(--tracking-wide);
+    }
+
+    .showcase-nav__brand span {
+      color: var(--text-primary);
+      font-weight: var(--weight-regular);
+    }
+
+    .showcase-nav__links {
+      display: flex;
+      gap: var(--space-1);
+      flex-wrap: wrap;
+    }
+
+    .showcase-nav__link {
+      font-size: var(--text-xs);
+      padding: var(--space-1) var(--space-3);
+      color: var(--text-secondary);
+      border-radius: var(--radius-full);
+      transition: var(--transition-fast);
+      text-decoration: none;
+      letter-spacing: var(--tracking-wide);
+      text-transform: uppercase;
+    }
+
+    .showcase-nav__link:hover {
+      background-color: var(--color-gold-muted);
+      color: var(--color-gold);
+    }
+
+    .showcase-section {
+      padding: var(--space-16) 0;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .showcase-section:last-child {
+      border-bottom: none;
+    }
+
+    .showcase-title {
+      font-family: var(--font-heading);
+      font-size: var(--text-2xl);
+      color: var(--text-heading);
+      margin-bottom: var(--space-2);
+    }
+
+    .showcase-desc {
+      color: var(--text-secondary);
+      font-size: var(--text-sm);
+      margin-bottom: var(--space-8);
+      max-width: 600px;
+    }
+
+    .showcase-subsection {
+      margin-bottom: var(--space-10);
+    }
+
+    .showcase-label {
+      font-size: var(--text-xs);
+      font-weight: var(--weight-semibold);
+      color: var(--color-gold);
+      text-transform: uppercase;
+      letter-spacing: var(--tracking-widest);
+      margin-bottom: var(--space-4);
+    }
+
+    .showcase-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      gap: var(--space-4);
+    }
+
+    .showcase-row--align-end {
+      align-items: flex-end;
+    }
+
+    /* Color Swatches */
+    .swatch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      gap: var(--space-4);
+    }
+
+    .swatch {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border-subtle);
+    }
+
+    .swatch__color {
+      height: 80px;
+      width: 100%;
+    }
+
+    .swatch__info {
+      padding: var(--space-2) var(--space-3);
+      background-color: var(--surface-card);
+    }
+
+    .swatch__name {
+      font-size: var(--text-xs);
+      font-weight: var(--weight-semibold);
+      color: var(--text-primary);
+    }
+
+    .swatch__value {
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+    }
+
+    /* Typography Scale */
+    .type-sample {
+      margin-bottom: var(--space-4);
+      padding-bottom: var(--space-4);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .type-sample:last-child {
+      border-bottom: none;
+    }
+
+    .type-sample__label {
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      margin-bottom: var(--space-1);
+    }
+
+    /* Spacing Scale */
+    .space-demo {
+      display: flex;
+      align-items: center;
+      gap: var(--space-4);
+      margin-bottom: var(--space-2);
+    }
+
+    .space-demo__bar {
+      height: 24px;
+      background: linear-gradient(90deg, var(--color-gold-dark), var(--color-gold));
+      border-radius: var(--radius-sm);
+      transition: var(--transition-base);
+    }
+
+    .space-demo__label {
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      min-width: 100px;
+      flex-shrink: 0;
+    }
+
+    /* Shadow demos */
+    .shadow-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: var(--space-6);
+    }
+
+    .shadow-demo {
+      padding: var(--space-6);
+      border-radius: var(--radius-lg);
+      background-color: var(--surface-card);
+      text-align: center;
+    }
+
+    .shadow-demo__label {
+      font-size: var(--text-xs);
+      color: var(--text-secondary);
+      font-family: var(--font-mono);
+      margin-top: var(--space-3);
+    }
+
+    /* Reveal animation base */
+    .reveal {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity var(--duration-slow) var(--ease-out),
+                  transform var(--duration-slow) var(--ease-out);
+    }
+
+    .reveal--visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    .showcase-footer {
+      text-align: center;
+      padding: var(--space-8) 0;
+      color: var(--text-secondary);
+      font-size: var(--text-sm);
+    }
+
+    .showcase-footer a {
+      color: var(--color-gold);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Skip to Content — Accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================================================
+       NAVIGATION — Showcase Links
+       ============================================================ -->
+  <nav class="showcase-nav" aria-label="Design system sections">
+    <div class="container showcase-nav__inner">
+      <div class="showcase-nav__brand">
+        DEJOYMEX <span>Design System</span>
+      </div>
+      <div class="showcase-nav__links">
+        <a href="#colors" class="showcase-nav__link">Colors</a>
+        <a href="#typography" class="showcase-nav__link">Type</a>
+        <a href="#spacing" class="showcase-nav__link">Spacing</a>
+        <a href="#buttons" class="showcase-nav__link">Buttons</a>
+        <a href="#cards" class="showcase-nav__link">Cards</a>
+        <a href="#section-headers" class="showcase-nav__link">Headers</a>
+        <a href="#forms" class="showcase-nav__link">Forms</a>
+        <a href="#grid" class="showcase-nav__link">Grid</a>
+        <a href="#shadows" class="showcase-nav__link">Shadows</a>
+      </div>
+      <button
+        data-theme-toggle
+        class="btn btn--outline btn--sm"
+        aria-label="Toggle theme"
+        id="theme-toggle-btn"
+      >
+        <span data-theme-icon>☀️</span>
+        <span data-theme-label>Light Mode</span>
+      </button>
+    </div>
+  </nav>
+
+
+  <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+  <main id="main-content">
+
+    <!-- Hero / Intro -->
+    <section class="section section--sm" aria-labelledby="hero-heading">
+      <div class="container text-center">
+        <p class="text-xs text-gold tracking-widest text-uppercase font-semibold mb-3">Foundation Showcase</p>
+        <h1 id="hero-heading" style="margin-bottom: var(--space-4);">
+          DEJOYMEX <span class="text-gold">FASHION HUB</span>
+        </h1>
+        <p class="text-md text-secondary mx-auto" style="max-width: 560px;">
+          <em>"Crafting Elegance, Defining Style"</em> — A complete design system foundation for a premium luxury fashion brand.
+        </p>
+        <div class="ornament mt-6 mb-8">
+          <span class="ornament__diamond"></span>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== COLORS ========== -->
+    <section id="colors" class="showcase-section reveal" aria-labelledby="colors-heading">
+      <div class="container">
+        <h2 id="colors-heading" class="showcase-title">Color Palette</h2>
+        <p class="showcase-desc">Brand colors, neutrals, and semantic status colors. All defined as CSS custom properties in <code>tokens.css</code>.</p>
+
+        <!-- Brand Colors -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Brand Colors</p>
+          <div class="swatch-grid">
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #D4AF37;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gold</p>
+                <p class="swatch__value">#D4AF37</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #E8D48B;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gold Light</p>
+                <p class="swatch__value">#E8D48B</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #B8960C;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gold Dark</p>
+                <p class="swatch__value">#B8960C</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #111111;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Black</p>
+                <p class="swatch__value">#111111</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #F8F5F0;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Ivory</p>
+                <p class="swatch__value">#F8F5F0</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #FFFFFF;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">White</p>
+                <p class="swatch__value">#FFFFFF</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Neutral Palette -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Neutral Palette</p>
+          <div class="swatch-grid">
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #FAFAF9;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 50</p>
+                <p class="swatch__value">#FAFAF9</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #E7E5E4;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 200</p>
+                <p class="swatch__value">#E7E5E4</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #A8A29E;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 400</p>
+                <p class="swatch__value">#A8A29E</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #57534E;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 600</p>
+                <p class="swatch__value">#57534E</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #292524;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 800</p>
+                <p class="swatch__value">#292524</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #1C1917;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Gray 900</p>
+                <p class="swatch__value">#1C1917</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Semantic Colors -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Semantic Colors</p>
+          <div class="swatch-grid">
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #2E7D32;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Success</p>
+                <p class="swatch__value">#2E7D32</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #C62828;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Error</p>
+                <p class="swatch__value">#C62828</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #1565C0;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Info</p>
+                <p class="swatch__value">#1565C0</p>
+              </div>
+            </div>
+            <div class="swatch">
+              <div class="swatch__color" style="background-color: #F9A825;"></div>
+              <div class="swatch__info">
+                <p class="swatch__name">Warning</p>
+                <p class="swatch__value">#F9A825</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== TYPOGRAPHY ========== -->
+    <section id="typography" class="showcase-section reveal" aria-labelledby="typography-heading">
+      <div class="container">
+        <h2 id="typography-heading" class="showcase-title">Typography</h2>
+        <p class="showcase-desc">Playfair Display for headings, Lora for body text. A modular type scale from 0.75rem to 4.5rem.</p>
+
+        <div class="showcase-subsection">
+          <p class="showcase-label">Heading Scale — Playfair Display</p>
+          <div class="type-sample">
+            <p class="type-sample__label">h1 — text-4xl (3rem / 48px)</p>
+            <h1 style="font-size: var(--text-4xl);">Crafting Elegance</h1>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">h2 — text-3xl (2.25rem / 36px)</p>
+            <h2 style="font-size: var(--text-3xl);">Defining Style</h2>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">h3 — text-2xl (1.875rem / 30px)</p>
+            <h3 style="font-size: var(--text-2xl);">Luxury Fashion</h3>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">h4 — text-xl (1.5rem / 24px)</p>
+            <h4 style="font-size: var(--text-xl);">Premium Collections</h4>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">h5 — text-lg (1.25rem / 20px)</p>
+            <h5 style="font-size: var(--text-lg);">Bridal Elegance</h5>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">h6 — text-md (1.125rem / 18px)</p>
+            <h6 style="font-size: var(--text-md);">Custom Tailoring</h6>
+          </div>
+        </div>
+
+        <div class="showcase-subsection">
+          <p class="showcase-label">Body Text — Lora</p>
+          <div class="type-sample">
+            <p class="type-sample__label">text-lg (1.25rem / 20px)</p>
+            <p style="font-size: var(--text-lg);">At DEJOYMEX FASHION HUB, every stitch tells a story of elegance, every thread weaves a narrative of uncompromising quality.</p>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">text-base (1rem / 16px) — default body</p>
+            <p>Our artisans bring decades of experience to every garment, ensuring that each piece reflects the timeless beauty and modern sophistication our brand is known for.</p>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">text-sm (0.875rem / 14px)</p>
+            <p style="font-size: var(--text-sm);">From luxurious bridal wear to exquisitely tailored ready-to-wear collections, we cater to the discerning tastes of women, couples, and families who demand the very best.</p>
+          </div>
+          <div class="type-sample">
+            <p class="type-sample__label">text-xs (0.75rem / 12px)</p>
+            <p style="font-size: var(--text-xs);">DEJOYMEX FASHION HUB — Crafting Elegance, Defining Style</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== SPACING ========== -->
+    <section id="spacing" class="showcase-section reveal" aria-labelledby="spacing-heading">
+      <div class="container">
+        <h2 id="spacing-heading" class="showcase-title">Spacing Scale</h2>
+        <p class="showcase-desc">4/8px-based spacing system. Each step doubles rhythm for visual consistency.</p>
+
+        <div class="showcase-subsection">
+          <p class="showcase-label">Spacing Tokens</p>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-1 (4px)</span>
+            <div class="space-demo__bar" style="width: 4px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-2 (8px)</span>
+            <div class="space-demo__bar" style="width: 8px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-3 (12px)</span>
+            <div class="space-demo__bar" style="width: 12px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-4 (16px)</span>
+            <div class="space-demo__bar" style="width: 16px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-6 (24px)</span>
+            <div class="space-demo__bar" style="width: 24px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-8 (32px)</span>
+            <div class="space-demo__bar" style="width: 32px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-12 (48px)</span>
+            <div class="space-demo__bar" style="width: 48px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-16 (64px)</span>
+            <div class="space-demo__bar" style="width: 64px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-20 (80px)</span>
+            <div class="space-demo__bar" style="width: 80px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-24 (96px)</span>
+            <div class="space-demo__bar" style="width: 96px;"></div>
+          </div>
+          <div class="space-demo">
+            <span class="space-demo__label">--space-32 (128px)</span>
+            <div class="space-demo__bar" style="width: 128px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== BUTTONS ========== -->
+    <section id="buttons" class="showcase-section reveal" aria-labelledby="buttons-heading">
+      <div class="container">
+        <h2 id="buttons-heading" class="showcase-title">Buttons</h2>
+        <p class="showcase-desc">Five button variants with three sizes. Each features a luxury shimmer hover animation and gold focus ring.</p>
+
+        <!-- Primary -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Primary — Gold</p>
+          <div class="showcase-row">
+            <button class="btn btn--primary btn--sm" id="btn-primary-sm">Small</button>
+            <button class="btn btn--primary" id="btn-primary-md">Book Consultation</button>
+            <button class="btn btn--primary btn--lg" id="btn-primary-lg">Explore Collection</button>
+          </div>
+        </div>
+
+        <!-- Secondary -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Secondary — Black / Ivory</p>
+          <div class="showcase-row">
+            <button class="btn btn--secondary btn--sm" id="btn-secondary-sm">Small</button>
+            <button class="btn btn--secondary" id="btn-secondary-md">View Lookbook</button>
+            <button class="btn btn--secondary btn--lg" id="btn-secondary-lg">Schedule Fitting</button>
+          </div>
+        </div>
+
+        <!-- Outline -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Outline — Gold Border</p>
+          <div class="showcase-row">
+            <button class="btn btn--outline btn--sm" id="btn-outline-sm">Small</button>
+            <button class="btn btn--outline" id="btn-outline-md">Learn More</button>
+            <button class="btn btn--outline btn--lg" id="btn-outline-lg">Our Services</button>
+          </div>
+        </div>
+
+        <!-- Ghost -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Ghost — Text Only</p>
+          <div class="showcase-row">
+            <button class="btn btn--ghost" id="btn-ghost-1">Read More →</button>
+            <button class="btn btn--ghost" id="btn-ghost-2">View All →</button>
+          </div>
+        </div>
+
+        <!-- States -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">States</p>
+          <div class="showcase-row">
+            <button class="btn btn--primary" disabled id="btn-disabled">Disabled</button>
+            <button class="btn btn--outline btn--full" id="btn-full-width" style="max-width: 320px;">Full Width Button</button>
+          </div>
+        </div>
+
+        <!-- Button Group -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Button Group</p>
+          <div class="btn-group">
+            <button class="btn btn--primary" id="btn-group-1">Primary Action</button>
+            <button class="btn btn--outline" id="btn-group-2">Secondary Action</button>
+            <button class="btn btn--ghost" id="btn-group-3">Cancel</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== SECTION HEADERS ========== -->
+    <section id="section-headers" class="showcase-section reveal" aria-labelledby="headers-heading">
+      <div class="container">
+        <h2 id="headers-heading" class="showcase-title">Section Headers</h2>
+        <p class="showcase-desc">Reusable section headers with gold ornamental dividers. Centered and left-aligned variants.</p>
+
+        <!-- Centered -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Centered (Default)</p>
+          <div class="section-header" id="section-header-centered">
+            <span class="section-header__label">Our Collections</span>
+            <h3 class="section-header__title">Crafted with Passion</h3>
+            <div class="section-header__divider" aria-hidden="true">
+              <span class="section-header__divider-icon">◆</span>
+            </div>
+            <p class="section-header__subtitle">Every piece in our collection is meticulously designed and handcrafted to embody the essence of luxury and timeless elegance.</p>
+          </div>
+        </div>
+
+        <!-- Left Aligned -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Left Aligned</p>
+          <div class="section-header section-header--left" id="section-header-left">
+            <span class="section-header__label">Bridal Collection</span>
+            <h3 class="section-header__title">Your Perfect Day</h3>
+            <div class="section-header__divider" aria-hidden="true">
+              <span class="section-header__divider-icon">◆</span>
+            </div>
+            <p class="section-header__subtitle">Bespoke bridal gowns crafted to make your special day truly unforgettable.</p>
+          </div>
+        </div>
+
+        <!-- Dividers & Ornaments -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Divider Variants</p>
+          <div class="divider divider--gold" id="divider-gold">
+            <span class="divider__text">DEJOYMEX</span>
+          </div>
+          <div class="ornament" id="ornament-diamond" style="margin: var(--space-6) 0;">
+            <span class="ornament__diamond"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== CARDS ========== -->
+    <section id="cards" class="showcase-section reveal" aria-labelledby="cards-heading">
+      <div class="container">
+        <h2 id="cards-heading" class="showcase-title">Cards</h2>
+        <p class="showcase-desc">Versatile card components with hover lift effects, gold accent borders, and image zoom transitions.</p>
+
+        <div class="grid grid--3">
+          <!-- Card 1 -->
+          <article class="card card--accent" id="card-womens-wear">
+            <div class="card__image">
+              <div style="width:100%; height:100%; background: linear-gradient(135deg, #2a1a0a, #3d2a14, #1a1a1a); display: flex; align-items: center; justify-content: center;">
+                <span style="font-size: 3rem;">👗</span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="card__label">Women's Wear</span>
+              <h3 class="card__title">Timeless Collections</h3>
+              <p class="card__text">Elegant designs that transcend seasons, crafted for the modern woman who values sophistication.</p>
+              <button class="btn btn--outline btn--sm">Explore</button>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="card card--accent" id="card-bridal">
+            <div class="card__image">
+              <div style="width:100%; height:100%; background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460); display: flex; align-items: center; justify-content: center;">
+                <span style="font-size: 3rem;">👰</span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="card__label">Bridal Wear</span>
+              <h3 class="card__title">Dream Gowns</h3>
+              <p class="card__text">Bespoke bridal creations that make your special day truly unforgettable. Each gown is a masterpiece.</p>
+              <button class="btn btn--outline btn--sm">View Gallery</button>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="card card--accent" id="card-consultation">
+            <div class="card__image">
+              <div style="width:100%; height:100%; background: linear-gradient(135deg, #2d132c, #3a1c3f, #1a1a2e); display: flex; align-items: center; justify-content: center;">
+                <span style="font-size: 3rem;">✨</span>
+              </div>
+            </div>
+            <div class="card__body">
+              <span class="card__label">Fashion Consultation</span>
+              <h3 class="card__title">Personal Styling</h3>
+              <p class="card__text">Expert guidance tailored to your unique style and occasion. Discover your perfect look with us.</p>
+              <button class="btn btn--outline btn--sm">Book Now</button>
+            </div>
+          </article>
+        </div>
+
+        <!-- Card with footer -->
+        <div class="showcase-subsection mt-12">
+          <p class="showcase-label">Card with Footer</p>
+          <div style="max-width: 360px;">
+            <article class="card" id="card-with-footer">
+              <div class="card__body">
+                <span class="card__label">Ready to Wear</span>
+                <h3 class="card__title">Summer 2026</h3>
+                <p class="card__text">Light fabrics, bold silhouettes. Our latest ready-to-wear line celebrates warmth and freedom.</p>
+              </div>
+              <div class="card__footer">
+                <span class="badge badge--gold">New</span>
+                <button class="btn btn--ghost btn--sm">View Details →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Badges & Tags -->
+        <div class="showcase-subsection mt-8">
+          <p class="showcase-label">Badges & Tags</p>
+          <div class="showcase-row">
+            <span class="badge badge--gold" id="badge-gold">New Collection</span>
+            <span class="badge badge--dark" id="badge-dark">Exclusive</span>
+            <span class="badge badge--outline" id="badge-outline">Limited Edition</span>
+            <span class="tag" id="tag-1">Bridal</span>
+            <span class="tag" id="tag-2">Luxury</span>
+            <span class="tag" id="tag-3">Bespoke</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== FORMS ========== -->
+    <section id="forms" class="showcase-section reveal" aria-labelledby="forms-heading">
+      <div class="container">
+        <h2 id="forms-heading" class="showcase-title">Form Inputs</h2>
+        <p class="showcase-desc">Form fields with gold focus rings, validation states, and accessible labels.</p>
+
+        <div style="max-width: 560px;">
+          <form id="demo-form" onsubmit="return false;" novalidate>
+            <!-- Text Input -->
+            <div class="form-group">
+              <label for="input-name" class="form-label form-label--required">Full Name</label>
+              <input
+                type="text"
+                id="input-name"
+                class="form-input"
+                placeholder="Enter your full name"
+                aria-required="true"
+              >
+            </div>
+
+            <!-- Email Input -->
+            <div class="form-group">
+              <label for="input-email" class="form-label form-label--required">Email Address</label>
+              <input
+                type="email"
+                id="input-email"
+                class="form-input"
+                placeholder="your@email.com"
+                aria-required="true"
+              >
+            </div>
+
+            <!-- Phone Input -->
+            <div class="form-group">
+              <label for="input-phone" class="form-label">Phone Number</label>
+              <input
+                type="tel"
+                id="input-phone"
+                class="form-input"
+                placeholder="+234 000 000 0000"
+              >
+            </div>
+
+            <!-- Select -->
+            <div class="form-group">
+              <label for="select-service" class="form-label form-label--required">Service Type</label>
+              <select id="select-service" class="form-select" aria-required="true">
+                <option value="" disabled selected>Choose a service</option>
+                <option value="womens-wear">Women's Wear</option>
+                <option value="bridal">Bridal Wear</option>
+                <option value="childrens">Children's Wear</option>
+                <option value="ready-to-wear">Ready-to-Wear</option>
+                <option value="consultation">Fashion Consultation</option>
+                <option value="alterations">Alterations</option>
+              </select>
+            </div>
+
+            <!-- Textarea -->
+            <div class="form-group">
+              <label for="textarea-message" class="form-label">Message</label>
+              <textarea
+                id="textarea-message"
+                class="form-textarea"
+                placeholder="Tell us about your dream outfit..."
+                rows="4"
+              ></textarea>
+            </div>
+
+            <!-- Error State Demo -->
+            <div class="form-group">
+              <label for="input-error-demo" class="form-label">Error State Demo</label>
+              <input
+                type="text"
+                id="input-error-demo"
+                class="form-input form-input--error"
+                value="Invalid input"
+                aria-invalid="true"
+                aria-describedby="error-msg-demo"
+              >
+              <p class="form-error" id="error-msg-demo" role="alert">This field contains an error. Please check and try again.</p>
+            </div>
+
+            <!-- Success State Demo -->
+            <div class="form-group">
+              <label for="input-success-demo" class="form-label">Success State Demo</label>
+              <input
+                type="text"
+                id="input-success-demo"
+                class="form-input form-input--success"
+                value="Valid input"
+                aria-describedby="success-msg-demo"
+              >
+            </div>
+
+            <!-- Disabled State -->
+            <div class="form-group">
+              <label for="input-disabled-demo" class="form-label">Disabled State</label>
+              <input
+                type="text"
+                id="input-disabled-demo"
+                class="form-input"
+                value="Cannot edit"
+                disabled
+              >
+            </div>
+
+            <!-- Input Group -->
+            <div class="form-group">
+              <label for="input-newsletter" class="form-label">Newsletter Signup</label>
+              <div class="input-group">
+                <input
+                  type="email"
+                  id="input-newsletter"
+                  class="form-input"
+                  placeholder="Enter your email"
+                >
+                <button type="button" class="btn btn--primary" id="btn-subscribe">Subscribe</button>
+              </div>
+            </div>
+
+            <!-- Submit -->
+            <div class="btn-group mt-8">
+              <button type="submit" class="btn btn--primary" id="btn-submit-form">Submit Inquiry</button>
+              <button type="reset" class="btn btn--outline" id="btn-reset-form">Reset</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== GRID SYSTEM ========== -->
+    <section id="grid" class="showcase-section reveal" aria-labelledby="grid-heading">
+      <div class="container">
+        <h2 id="grid-heading" class="showcase-title">Grid System</h2>
+        <p class="showcase-desc">Responsive grids that collapse to single-column on mobile. 2, 3, and 4 column variants.</p>
+
+        <!-- 2 Column Grid -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">2-Column Grid</p>
+          <div class="grid grid--2" id="grid-2col">
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 1</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 2</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Column Grid -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">3-Column Grid</p>
+          <div class="grid grid--3" id="grid-3col">
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 1</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 2</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 3</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Column Grid -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">4-Column Grid</p>
+          <div class="grid grid--4" id="grid-4col">
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 1</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 2</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 3</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Column 4</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Auto-fit Grid -->
+        <div class="showcase-subsection">
+          <p class="showcase-label">Auto-fit Grid (min 280px)</p>
+          <div class="grid grid--auto-fit" id="grid-autofit">
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Auto 1</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Auto 2</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Auto 3</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Auto 4</p>
+            </div>
+            <div class="p-6 bg-secondary rounded-lg border text-center">
+              <p class="text-sm text-secondary">Auto 5</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========== SHADOWS ========== -->
+    <section id="shadows" class="showcase-section reveal" aria-labelledby="shadows-heading">
+      <div class="container">
+        <h2 id="shadows-heading" class="showcase-title">Shadows</h2>
+        <p class="showcase-desc">Standard elevation shadows and luxury gold-tinted variants for premium elements.</p>
+
+        <div class="showcase-subsection">
+          <p class="showcase-label">Standard Shadows</p>
+          <div class="shadow-grid">
+            <div class="shadow-demo" style="box-shadow: var(--shadow-sm);" id="shadow-sm">
+              <p class="shadow-demo__label">shadow-sm</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-md);" id="shadow-md">
+              <p class="shadow-demo__label">shadow-md</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-lg);" id="shadow-lg">
+              <p class="shadow-demo__label">shadow-lg</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-xl);" id="shadow-xl">
+              <p class="shadow-demo__label">shadow-xl</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="showcase-subsection">
+          <p class="showcase-label">Gold-Tinted Shadows</p>
+          <div class="shadow-grid">
+            <div class="shadow-demo" style="box-shadow: var(--shadow-gold-sm);" id="shadow-gold-sm">
+              <p class="shadow-demo__label">gold-sm</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-gold-md);" id="shadow-gold-md">
+              <p class="shadow-demo__label">gold-md</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-gold-lg);" id="shadow-gold-lg">
+              <p class="shadow-demo__label">gold-lg</p>
+            </div>
+            <div class="shadow-demo" style="box-shadow: var(--shadow-gold-xl);" id="shadow-gold-xl">
+              <p class="shadow-demo__label">gold-xl</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="showcase-footer" role="contentinfo">
+    <div class="container">
+      <div class="ornament mb-6">
+        <span class="ornament__diamond"></span>
+      </div>
+      <p>&copy; 2026 <strong>DEJOYMEX FASHION HUB</strong> — Design System v1.0</p>
+      <p class="mt-2">Crafting Elegance, Defining Style</p>
+    </div>
+  </footer>
+
+
+  <!-- ============================================================
+       SCRIPTS
+       ============================================================ -->
+  <script src="assets/js/theme-switcher.js"></script>
+  <script src="assets/js/utils.js"></script>
+  <script>
+    // Initialize scroll-reveal animations
+    document.addEventListener('DOMContentLoaded', function () {
+      DejoyUtils.initReveal();
+
+      // Wire up theme toggle button
+      var toggleBtn = document.getElementById('theme-toggle-btn');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', function () {
+          toggleTheme();
+        });
+      }
+    });
+  </script>
+
+</body>
+</html>
